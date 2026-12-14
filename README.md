@@ -329,3 +329,18 @@ Designed and developed as a professional portfolio to showcase technical experti
 ---
 
 © 2026 Rakesh Paka. All Rights Reserved.
+
+
+## Liquid Glass Navigation
+
+An iPhone-inspired Liquid Glass navigation experience featuring:
+
+- Single-line rounded glass navigation bar.
+- Smooth sliding active-section indicator.
+- Matching 48 × 48 px R.P logo and theme toggle.
+- Spring-like press and release animations.
+- Translucent glass effects and subtle reflections.
+- Light and dark theme compatibility.
+- Automatic navigation highlight while scrolling.
+- Responsive mobile hamburger menu.
+- Reduced-motion accessibility support.

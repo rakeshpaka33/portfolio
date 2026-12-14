@@ -728,3 +728,110 @@ document.addEventListener("DOMContentLoaded", () => {
 /* ==========================================
    END OF PORTFOLIO JAVASCRIPT
 ========================================== */
+
+// ==========================================
+// LIQUID GLASS NAVIGATION ANIMATION
+// ==========================================
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const nav = document.querySelector(".navbar .nav-links");
+
+    if (!nav) return;
+
+    const links = Array.from(nav.querySelectorAll("a"));
+    const desktop = window.matchMedia("(min-width: 901px)");
+
+    if (!links.length) return;
+
+    function moveGlass(link) {
+
+        if (!link || !desktop.matches) {
+            nav.classList.remove("glass-ready");
+            return;
+        }
+
+        const navRect = nav.getBoundingClientRect();
+        const linkRect = link.getBoundingClientRect();
+
+        const x = linkRect.left - navRect.left - nav.clientLeft;
+
+        nav.style.setProperty(
+            "--glass-x",
+            `${x}px`
+        );
+
+        nav.style.setProperty(
+            "--glass-width",
+            `${linkRect.width}px`
+        );
+
+        nav.classList.add("glass-ready");
+    }
+
+    function syncGlass() {
+
+        const activeLink =
+            nav.querySelector("a.active") || links[0];
+
+        moveGlass(activeLink);
+    }
+
+    // Move glass when clicking navigation items
+
+    links.forEach(link => {
+
+        link.addEventListener("click", () => {
+            moveGlass(link);
+        });
+
+    });
+
+    // Follow existing active section while scrolling
+
+    const observer = new MutationObserver(() => {
+        syncGlass();
+    });
+
+    links.forEach(link => {
+
+        observer.observe(link, {
+            attributes: true,
+            attributeFilter: ["class"]
+        });
+
+    });
+
+    // Return glass highlight to Home on logo click
+
+    const logo = document.querySelector(".navbar .logo");
+
+    if (logo) {
+
+        logo.addEventListener("click", () => {
+
+            const homeLink =
+                nav.querySelector('a[href="#home"]');
+
+            moveGlass(homeLink || links[0]);
+
+        });
+
+    }
+
+    // Maintain alignment when resizing
+
+    window.addEventListener("resize", syncGlass);
+    window.addEventListener("load", syncGlass);
+
+    if (document.fonts) {
+        document.fonts.ready.then(syncGlass);
+    }
+
+    // Initialise glass indicator
+
+    requestAnimationFrame(syncGlass);
+
+});
+
+// END OF LIQUID GLASS NAVIGATION
