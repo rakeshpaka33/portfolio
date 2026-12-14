@@ -28,7 +28,7 @@
 
     <!-- Favicon -->
     <link rel="icon"
-        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080e1a'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='28' fill='%2338bdf8'%3ERP%3C/text%3E%3C/svg%3E">
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080e1a'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='28' fill='%2338bdf8'%3ER.P%3C/text%3E%3C/svg%3E">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,7 +67,7 @@
         <nav class="navbar" aria-label="Main navigation">
 
             <a href="#home" class="logo" aria-label="Rakesh Paka home">
-                RP<span>.</span>
+                R<span>.</span>P
             </a>
 
             <ul class="nav-links" id="nav-links">
@@ -162,37 +162,6 @@
 
                         Explore My Work
                         <i data-lucide="arrow-up-right"></i>
-
-                    </a>
-
-                </div>
-
-                <div class="social-links">
-
-                    <a href="https://www.linkedin.com/in/rakeshpaka/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="LinkedIn">
-
-                        <i data-lucide="linkedin"></i>
-                        LinkedIn
-
-                    </a>
-
-                    <a href="https://github.com/rakeshpaka33"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="GitHub">
-
-                        <i data-lucide="github"></i>
-                        GitHub
-
-                    </a>
-
-                    <a href="#contact">
-
-                        <i data-lucide="mail"></i>
-                        Contact
 
                     </a>
 
@@ -777,17 +746,6 @@
 
             </div>
 
-            <a class="btn secondary"
-                href="https://github.com/rakeshpaka33"
-                target="_blank"
-                rel="noopener noreferrer">
-
-                <i data-lucide="github"></i>
-
-                Explore GitHub Profile
-
-            </a>
-
         </section>
 
         <!-- ================= BANKING & PAYMENTS ================= -->
@@ -1010,88 +968,107 @@
 
             <h2 class="section-title">Let's Connect</h2>
 
-            <p>
-                Open to QA Automation Engineer, SDET
-                and Senior Quality Engineering opportunities.
-            </p>
+            <p class="contact-availability">
 
-            <p>
+                <span class="status-dot"></span>
 
-                <i data-lucide="map-pin"></i>
-
-                Preferred Locations: Hyderabad and Bengaluru
+                Open to new opportunities
 
             </p>
 
-            <div class="contact-links">
+            <div class="contact-grid">
 
                 <!-- Email -->
 
-                <a class="btn primary"
-                    href="mailto:rakeshpaka33@gmail.com">
+                <a href="mailto:rakeshpaka33@gmail.com"
+                    class="contact-card">
 
-                    <i data-lucide="mail"></i>
+                    <div class="contact-card-header">
 
-                    Email Me
+                        <i data-lucide="mail"></i>
+
+                        <span>Email</span>
+
+                        <i data-lucide="arrow-up-right"
+                            class="contact-arrow"></i>
+
+                    </div>
+
+                    <strong>rakeshpaka33@gmail.com</strong>
 
                 </a>
 
-                <!-- Copy Email -->
+                <!-- Mobile -->
 
-                <button type="button"
-                    class="btn secondary"
-                    id="copy-email"
-                    data-email="rakeshpaka33@gmail.com">
+                <a href="tel:+919100476505"
+                    class="contact-card">
 
-                    <i data-lucide="copy"></i>
+                    <div class="contact-card-header">
 
-                    Copy Email
+                        <i data-lucide="phone"></i>
 
-                </button>
+                        <span>Mobile</span>
+
+                        <i data-lucide="arrow-up-right"
+                            class="contact-arrow"></i>
+
+                    </div>
+
+                    <strong>+91 9100476505</strong>
+
+                </a>
 
                 <!-- LinkedIn -->
 
-                <a class="btn secondary"
-                    href="https://www.linkedin.com/in/rakeshpaka/"
+                <a href="https://www.linkedin.com/in/rakeshpaka/"
+                    class="contact-card"
                     target="_blank"
                     rel="noopener noreferrer">
 
-                    <i data-lucide="linkedin"></i>
+                    <div class="contact-card-header">
 
-                    LinkedIn
+                        <i data-lucide="linkedin"></i>
 
-                </a>
+                        <span>LinkedIn</span>
 
-                <!-- GitHub -->
+                        <i data-lucide="arrow-up-right"
+                            class="contact-arrow"></i>
 
-                <a class="btn secondary"
-                    href="https://github.com/rakeshpaka33"
-                    target="_blank"
-                    rel="noopener noreferrer">
+                    </div>
 
-                    <i data-lucide="github"></i>
-
-                    GitHub
+                    <strong>Rakesh Paka</strong>
 
                 </a>
 
                 <!-- Resume -->
 
                 <a href="assets/Rakesh_Resume.pdf"
-                    class="btn secondary"
+                    class="contact-card"
                     download>
 
-                    <i data-lucide="download"></i>
+                    <div class="contact-card-header">
 
-                    Download Resume
+                        <i data-lucide="download"></i>
+
+                        <span>Resume</span>
+
+                        <i data-lucide="arrow-up-right"
+                            class="contact-arrow"></i>
+
+                    </div>
+
+                    <strong>Download PDF</strong>
 
                 </a>
 
             </div>
 
-            <p id="copy-status"
-                role="status"
-                aria-live="polite">
+            <p class="contact-location">
+
+                <i data-lucide="map-pin"></i>
+
+                Hyderabad | Bengaluru
+
             </p>
 
         </section>

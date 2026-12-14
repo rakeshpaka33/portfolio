@@ -329,6 +329,7 @@ header {
 .status-dot {
     width: 8px;
     height: 8px;
+    flex-shrink: 0;
     border-radius: 50%;
     background: var(--success);
     animation: status-pulse 2s infinite;
@@ -490,8 +491,7 @@ header {
 
 /* 09. BUTTONS */
 
-.hero-buttons,
-.contact-links {
+.hero-buttons {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -555,34 +555,7 @@ body.light-theme .btn.primary,
     border-color: var(--accent);
 }
 
-/* 10. SOCIAL LINKS */
-
-.social-links {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-    margin-top: 25px;
-}
-
-.social-links a {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    color: var(--muted);
-    font-size: 13px;
-    font-weight: 600;
-    transition: color var(--transition);
-}
-
-.social-links a:hover {
-    color: var(--accent);
-}
-
-.social-links svg {
-    width: 17px;
-    height: 17px;
-}
+/* 10. HERO LOCATION */
 
 .location {
     display: flex;
@@ -1046,10 +1019,6 @@ body.light-theme .btn.primary,
     margin-top: 15px;
 }
 
-#projects > .btn {
-    margin-top: 30px;
-}
-
 /* 19. BANKING AND PAYMENTS */
 
 .domain-tags {
@@ -1191,40 +1160,188 @@ body.light-theme .btn.primary,
     margin-top: 5px;
 }
 
-/* 22. CONTACT SECTION */
+/* ==========================================
+   22. CONTACT SECTION - MINIMAL DESIGN
+========================================== */
 
 #contact {
     text-align: center;
-    margin-bottom: 50px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+    margin-bottom: 20px;
+}
+
+#contact .eyebrow {
+    margin-bottom: 10px;
+}
+
+#contact .section-title {
+    margin-bottom: 18px;
+    padding-bottom: 15px;
 }
 
 #contact .section-title::after {
     left: 50%;
+    width: 40px;
     transform: translateX(-50%);
 }
 
-#contact > p:not(.eyebrow) {
-    max-width: 650px;
-    margin: 0 auto 16px;
-    font-size: 15px;
-}
+/* Availability */
 
-#contact > p > svg {
-    color: var(--accent);
-    width: 17px;
-    height: 17px;
-}
-
-.contact-links {
+#contact .contact-availability {
+    display: flex;
+    align-items: center;
     justify-content: center;
-    margin-top: 30px;
+    gap: 8px;
+
+    color: var(--success);
+    font-size: 13px;
+    font-weight: 600;
+
+    margin-bottom: 25px;
 }
 
-#copy-status {
-    min-height: 25px;
-    margin-top: 15px !important;
-    color: var(--success) !important;
-    font-size: 13px !important;
+.contact-availability .status-dot {
+    width: 7px;
+    height: 7px;
+    flex-shrink: 0;
+}
+
+/* Contact Grid */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
+    gap: 14px;
+
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+/* Contact Cards */
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+
+    min-width: 0;
+    min-height: 95px;
+    padding: 18px 20px;
+
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+
+    text-align: left;
+    text-decoration: none;
+
+    transition:
+        transform var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition),
+        background var(--transition);
+}
+
+/* Card Header */
+
+.contact-card-header {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.contact-card-header > svg {
+    width: 18px;
+    height: 18px;
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.contact-card-header span {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.contact-card-header .contact-arrow {
+    width: 14px;
+    height: 14px;
+    margin-left: auto;
+    color: var(--accent);
+
+    transition: transform var(--transition);
+}
+
+/* Contact Values */
+
+.contact-card strong {
+    display: block;
+
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+
+    transition: color var(--transition);
+}
+
+/* Contact Hover Effects */
+
+.contact-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+    box-shadow: 0 0 20px rgba(var(--accent-rgb), 0.10);
+}
+
+.contact-card:hover strong {
+    color: var(--accent);
+}
+
+.contact-card:hover .contact-arrow {
+    transform: translate(2px, -2px);
+}
+
+.contact-card:active {
+    transform: translateY(0);
+}
+
+.contact-card:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+/* Preferred Locations */
+
+#contact .contact-location {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    margin-top: 22px;
+
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.contact-location svg {
+    width: 16px;
+    height: 16px;
+    color: var(--accent);
+}
+
+/* Contact Light Theme */
+
+body.light-mode #contact .contact-availability,
+body.light-theme #contact .contact-availability,
+[data-theme="light"] #contact .contact-availability {
+    color: #15803d;
 }
 
 /* 23. FOOTER */
@@ -1290,8 +1407,6 @@ footer p + p {
 }
 
 /* 25. SCROLL REVEAL ANIMATIONS */
-
-/* Content remains visible without JavaScript. */
 
 .reveal {
     opacity: 1;
@@ -1548,7 +1663,6 @@ footer p + p {
 
     .hero-tags,
     .hero-buttons,
-    .social-links,
     .location {
         justify-content: center;
     }
@@ -1666,15 +1780,43 @@ footer p + p {
         min-height: auto;
     }
 
-    .contact-links {
-        gap: 10px;
-    }
-
     .back-to-top {
         right: 15px;
         bottom: 15px;
         width: 42px;
         height: 42px;
+    }
+
+}
+
+/* Contact Mobile Layout */
+
+@media (max-width: 600px) {
+
+    #contact {
+        padding-top: 40px;
+        padding-bottom: 40px;
+        margin-bottom: 10px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        max-width: 380px;
+        gap: 10px;
+    }
+
+    .contact-card {
+        min-height: 85px;
+        padding: 15px 18px;
+    }
+
+    .contact-card strong {
+        font-size: 14px;
+    }
+
+    #contact .contact-location {
+        margin-top: 20px;
+        font-size: 12px;
     }
 
 }
@@ -1713,10 +1855,6 @@ footer p + p {
         font-size: 13px;
     }
 
-    .social-links {
-        gap: 16px;
-    }
-
     .tech-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -1748,10 +1886,6 @@ footer p + p {
 
     .card {
         padding: 20px;
-    }
-
-    .contact-links .btn {
-        width: 100%;
     }
 
 }

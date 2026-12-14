@@ -19,9 +19,11 @@ document.addEventListener("DOMContentLoaded", () => {
     ========================================== */
 
     function refreshIcons() {
+
         if (window.lucide) {
             window.lucide.createIcons();
         }
+
     }
 
     refreshIcons();
@@ -35,9 +37,14 @@ document.addEventListener("DOMContentLoaded", () => {
     let savedTheme = "dark";
 
     try {
-        savedTheme = localStorage.getItem("portfolio-theme") || "dark";
+
+        savedTheme =
+            localStorage.getItem("portfolio-theme") || "dark";
+
     } catch (error) {
+
         console.warn("Theme storage unavailable.");
+
     }
 
     function applyTheme(theme) {
@@ -71,10 +78,12 @@ document.addEventListener("DOMContentLoaded", () => {
         );
 
         if (themeColor) {
+
             themeColor.setAttribute(
                 "content",
                 isLight ? "#f1f5f9" : "#080e1a"
             );
+
         }
 
         refreshIcons();
@@ -87,7 +96,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         themeToggle.addEventListener("click", () => {
 
-            const currentTheme = root.getAttribute("data-theme");
+            const currentTheme =
+                root.getAttribute("data-theme");
 
             const nextTheme =
                 currentTheme === "light" ? "dark" : "light";
@@ -95,9 +105,18 @@ document.addEventListener("DOMContentLoaded", () => {
             applyTheme(nextTheme);
 
             try {
-                localStorage.setItem("portfolio-theme", nextTheme);
+
+                localStorage.setItem(
+                    "portfolio-theme",
+                    nextTheme
+                );
+
             } catch (error) {
-                console.warn("Unable to save theme preference.");
+
+                console.warn(
+                    "Unable to save theme preference."
+                );
+
             }
 
         });
@@ -109,6 +128,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ========================================== */
 
     const menuToggle = document.getElementById("menu-toggle");
+
     const navLinks = document.getElementById("nav-links");
 
     function setMenu(open) {
@@ -139,7 +159,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         menuToggle.addEventListener("click", () => {
 
-            const isOpen = navLinks.classList.contains("open");
+            const isOpen =
+                navLinks.classList.contains("open");
 
             setMenu(!isOpen);
 
@@ -148,10 +169,14 @@ document.addEventListener("DOMContentLoaded", () => {
         navLinks.querySelectorAll("a").forEach(link => {
 
             link.addEventListener("click", () => {
+
                 setMenu(false);
+
             });
 
         });
+
+        /* Close menu when clicking outside */
 
         document.addEventListener("click", event => {
 
@@ -160,10 +185,14 @@ document.addEventListener("DOMContentLoaded", () => {
                 !navLinks.contains(event.target) &&
                 !menuToggle.contains(event.target)
             ) {
+
                 setMenu(false);
+
             }
 
         });
+
+        /* Close menu using Escape key */
 
         document.addEventListener("keydown", event => {
 
@@ -171,16 +200,23 @@ document.addEventListener("DOMContentLoaded", () => {
                 event.key === "Escape" &&
                 navLinks.classList.contains("open")
             ) {
+
                 setMenu(false);
+
                 menuToggle.focus();
+
             }
 
         });
 
+        /* Reset mobile menu on desktop */
+
         window.addEventListener("resize", () => {
 
             if (window.innerWidth > 900) {
+
                 setMenu(false);
+
             }
 
         });
@@ -194,16 +230,25 @@ document.addEventListener("DOMContentLoaded", () => {
     const typingText = document.getElementById("typing-text");
 
     const roles = [
+
         "QA Automation Engineer",
+
         "Software Development Engineer in Test",
+
         "Selenium Java Automation Engineer",
+
         "Playwright TypeScript Engineer",
+
         "REST API Automation Engineer",
+
         "Banking & Payments QA Engineer"
+
     ];
 
     let roleIndex = 0;
+
     let characterIndex = 0;
+
     let deleting = false;
 
     function typeRole() {
@@ -232,16 +277,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
         let speed = deleting ? 35 : 65;
 
-        if (!deleting && characterIndex === currentRole.length) {
+        if (
+            !deleting &&
+            characterIndex === currentRole.length
+        ) {
 
             deleting = true;
+
             speed = 2200;
 
-        } else if (deleting && characterIndex === 0) {
+        } else if (
+            deleting &&
+            characterIndex === 0
+        ) {
 
             deleting = false;
 
-            roleIndex = (roleIndex + 1) % roles.length;
+            roleIndex =
+                (roleIndex + 1) % roles.length;
 
             speed = 350;
 
@@ -270,7 +323,8 @@ document.addEventListener("DOMContentLoaded", () => {
        05. ANIMATED CAREER COUNTERS
     ========================================== */
 
-    const counters = document.querySelectorAll("[data-count]");
+    const counters =
+        document.querySelectorAll("[data-count]");
 
     function animateCounter(counter) {
 
@@ -306,7 +360,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 target * easedProgress
             );
 
-            counter.textContent = currentValue + suffix;
+            counter.textContent =
+                currentValue + suffix;
 
             if (progress < 1) {
 
@@ -314,7 +369,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
             } else {
 
-                counter.textContent = target + suffix;
+                counter.textContent =
+                    target + suffix;
 
             }
 
@@ -327,6 +383,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if ("IntersectionObserver" in window) {
 
         const counterObserver = new IntersectionObserver(
+
             (entries, observer) => {
 
                 entries.forEach(entry => {
@@ -342,13 +399,17 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
 
             },
+
             {
                 threshold: 0.35
             }
+
         );
 
         counters.forEach(counter => {
+
             counterObserver.observe(counter);
+
         });
 
     }
@@ -357,7 +418,8 @@ document.addEventListener("DOMContentLoaded", () => {
        06. SCROLL REVEAL ANIMATIONS
     ========================================== */
 
-    const revealElements = document.querySelectorAll(".reveal");
+    const revealElements =
+        document.querySelectorAll(".reveal");
 
     if (
         "IntersectionObserver" in window &&
@@ -365,6 +427,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ) {
 
         const revealObserver = new IntersectionObserver(
+
             (entries, observer) => {
 
                 entries.forEach(entry => {
@@ -380,34 +443,43 @@ document.addEventListener("DOMContentLoaded", () => {
                 });
 
             },
+
             {
                 threshold: 0,
                 rootMargin: "0px 0px -40px 0px"
             }
+
         );
 
         revealElements.forEach(element => {
+
             revealObserver.observe(element);
+
         });
 
     } else {
 
         revealElements.forEach(element => {
+
             element.classList.add("visible");
+
         });
 
     }
 
     root.classList.add("js-enabled");
 
-    // Keep keyboard-focused content visible.
+    /* Keep keyboard-focused content visible */
 
     document.addEventListener("focusin", event => {
 
-        const section = event.target.closest(".reveal");
+        const section =
+            event.target.closest(".reveal");
 
         if (section) {
+
             section.classList.add("visible");
+
         }
 
     });
@@ -442,7 +514,8 @@ document.addEventListener("DOMContentLoaded", () => {
        08. BACK TO TOP BUTTON
     ========================================== */
 
-    const backToTop = document.getElementById("back-to-top");
+    const backToTop =
+        document.getElementById("back-to-top");
 
     function updateBackToTop() {
 
@@ -484,9 +557,13 @@ document.addEventListener("DOMContentLoaded", () => {
     );
 
     const sections = Array.from(navigationLinks)
+
         .map(link => document.getElementById(
+
             link.getAttribute("href").substring(1)
+
         ))
+
         .filter(Boolean);
 
     function updateActiveNavigation() {
@@ -495,7 +572,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
         const header = document.querySelector("header");
 
-        const offset = (header ? header.offsetHeight : 80) + 80;
+        const offset =
+            (header ? header.offsetHeight : 80) + 80;
 
         sections.forEach(section => {
 
@@ -515,20 +593,25 @@ document.addEventListener("DOMContentLoaded", () => {
 
         if (atBottom && sections.length) {
 
-            currentSection = sections[sections.length - 1].id;
+            currentSection =
+                sections[sections.length - 1].id;
 
         }
 
         navigationLinks.forEach(link => {
 
             const isActive =
-                link.getAttribute("href") === "#" + currentSection;
+                link.getAttribute("href") ===
+                "#" + currentSection;
 
             link.classList.toggle("active", isActive);
 
             if (isActive) {
 
-                link.setAttribute("aria-current", "location");
+                link.setAttribute(
+                    "aria-current",
+                    "location"
+                );
 
             } else {
 
@@ -564,161 +647,81 @@ document.addEventListener("DOMContentLoaded", () => {
 
             scrollScheduled = true;
 
-            requestAnimationFrame(updateScrollFeatures);
+            requestAnimationFrame(
+                updateScrollFeatures
+            );
 
         }
 
     }
 
     window.addEventListener(
+
         "scroll",
+
         handleScroll,
-        { passive: true }
+
+        {
+            passive: true
+        }
+
     );
 
-    window.addEventListener("resize", handleScroll);
+    window.addEventListener(
+        "resize",
+        handleScroll
+    );
 
-    window.addEventListener("load", handleScroll);
+    window.addEventListener(
+        "load",
+        handleScroll
+    );
 
     updateScrollFeatures();
 
     /* ==========================================
-       11. COPY EMAIL FUNCTIONALITY
+       11. AUTOMATIC COPYRIGHT YEAR
     ========================================== */
 
-    const copyEmailButton = document.getElementById("copy-email");
-
-    const copyStatus = document.getElementById("copy-status");
-
-    let copyResetTimer;
-
-    if (copyEmailButton) {
-
-        copyEmailButton.addEventListener("click", async () => {
-
-            const email = copyEmailButton.dataset.email;
-
-            if (!email) return;
-
-            try {
-
-                if (
-                    navigator.clipboard &&
-                    window.isSecureContext
-                ) {
-
-                    await navigator.clipboard.writeText(email);
-
-                } else {
-
-                    const textArea = document.createElement(
-                        "textarea"
-                    );
-
-                    textArea.value = email;
-
-                    textArea.style.position = "fixed";
-
-                    textArea.style.opacity = "0";
-
-                    document.body.appendChild(textArea);
-
-                    textArea.select();
-
-                    let copied = false;
-
-                    try {
-
-                        copied = document.execCommand("copy");
-
-                    } finally {
-
-                        textArea.remove();
-
-                        copyEmailButton.focus();
-
-                    }
-
-                    if (!copied) {
-
-                        throw new Error("Copy unsuccessful");
-
-                    }
-
-                }
-
-                copyEmailButton.innerHTML =
-                    '<i data-lucide="check"></i> Email Copied!';
-
-                if (copyStatus) {
-
-                    copyStatus.textContent =
-                        "Email address copied successfully.";
-
-                }
-
-                refreshIcons();
-
-                clearTimeout(copyResetTimer);
-
-                copyResetTimer = setTimeout(() => {
-
-                    copyEmailButton.innerHTML =
-                        '<i data-lucide="copy"></i> Copy Email';
-
-                    if (copyStatus) {
-
-                        copyStatus.textContent = "";
-
-                    }
-
-                    refreshIcons();
-
-                }, 2500);
-
-            } catch (error) {
-
-                if (copyStatus) {
-
-                    copyStatus.textContent =
-                        "Please copy manually: " + email;
-
-                }
-
-            }
-
-        });
-
-    }
-
-    /* ==========================================
-       12. AUTOMATIC COPYRIGHT YEAR
-    ========================================== */
-
-    const yearElement = document.getElementById("year");
+    const yearElement =
+        document.getElementById("year");
 
     if (yearElement) {
 
-        yearElement.textContent = new Date().getFullYear();
+        yearElement.textContent =
+            new Date().getFullYear();
 
     }
 
     /* ==========================================
-       13. FINAL INITIALISATION
+       12. FINAL INITIALISATION
     ========================================== */
 
     refreshIcons();
 
     console.log(
+
         "%c RAKESH PAKA | PORTFOLIO 2.0 ",
-        "background:#080e1a;color:#38bdf8;font-size:18px;font-weight:bold;padding:10px;"
+
+        "background:#080e1a;" +
+        "color:#38bdf8;" +
+        "font-size:18px;" +
+        "font-weight:bold;" +
+        "padding:10px;"
+
     );
 
     console.log(
+
         "QA Automation Engineer | SDET | Banking & Payments"
+
     );
 
-    console.log("Portfolio initialised successfully.");
+    console.log(
+
+        "Portfolio initialised successfully."
+
+    );
 
 });
 
