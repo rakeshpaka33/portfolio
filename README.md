@@ -188,7 +188,6 @@ Integrated automated regression suites with Jenkins pipelines to support continu
 - Click-to-call mobile number
 - LinkedIn profile access
 - Direct PDF resume download
-- Availability status indicator
 - Preferred job locations
 - Responsive single-column mobile layout
 

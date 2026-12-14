@@ -1915,3 +1915,34 @@ footer p + p {
 /* ==========================================
    END OF PREMIUM PORTFOLIO CSS
 ========================================== */
+
+/* Compact Contact Section */
+
+#contact {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-bottom: 10px;
+}
+
+#contact .eyebrow {
+    margin-bottom: 5px;
+}
+
+#contact .section-title {
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+}
+
+#contact .contact-grid {
+    gap: 10px;
+}
+
+#contact .contact-card {
+    min-height: 75px;
+    padding: 12px 16px;
+    gap: 5px;
+}
+
+#contact .contact-location {
+    margin-top: 14px;
+}
