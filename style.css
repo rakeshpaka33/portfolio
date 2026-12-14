@@ -1,0 +1,660 @@
+
+/* ========================================
+   RAKESH PAKA - PROFESSIONAL PORTFOLIO
+   Premium Dark Theme
+======================================== */
+
+:root {
+    --background: #080e1a;
+    --surface: #111b2d;
+    --accent: #38bdf8;
+    --accent-secondary: #22d3ee;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #23334d;
+}
+
+/* Global Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+::selection {
+    background: var(--accent);
+    color: var(--background);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(8, 14, 26, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1400px;
+    margin: auto;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.hero {
+    max-width: 1400px;
+    margin: auto;
+    min-height: 85vh;
+    padding: 80px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.hero-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.subtitle {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 5px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 82px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero h2 {
+    font-size: clamp(20px, 2.5vw, 30px);
+    color: var(--accent-secondary);
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.subtitle) {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 650px;
+}
+
+/* ========================================
+   LINKEDIN STYLE CIRCULAR PROFILE PHOTO
+======================================== */
+
+.hero-image {
+    flex-shrink: 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-image img {
+    display: block;
+
+    /* Equal width and height */
+    width: 320px;
+    height: 320px;
+
+    /* Perfect circular shape */
+    border-radius: 50%;
+
+    /* Maintain photo proportions */
+    object-fit: cover;
+    object-position: center 25%;
+
+    /* Cyan border and glow */
+    border: 3px solid var(--accent);
+
+    box-shadow:
+        0 0 20px rgba(56, 189, 248, 0.20),
+        0 0 45px rgba(56, 189, 248, 0.15);
+
+    transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+/* Profile Photo Hover Effect */
+
+.hero-image img:hover {
+    transform: scale(1.04);
+
+    box-shadow:
+        0 0 25px rgba(56, 189, 248, 0.35),
+        0 0 55px rgba(56, 189, 248, 0.20);
+}
+
+/* ========================================
+   BUTTONS
+======================================== */
+
+.hero-buttons,
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 26px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.btn.primary {
+    background: var(--accent);
+    color: #080e1a;
+    border: 1px solid var(--accent);
+}
+
+.btn.primary:hover {
+    background: var(--accent-secondary);
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.3);
+    transform: translateY(-3px);
+}
+
+.btn.secondary {
+    border: 1px solid var(--accent);
+    color: var(--accent);
+}
+
+.btn.secondary:hover {
+    background: rgba(56, 189, 248, 0.1);
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   CAREER STATISTICS
+======================================== */
+
+.stats {
+    max-width: 1200px;
+    margin: 0 auto 50px;
+    padding: 20px 6%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 30px 20px;
+    border-radius: 16px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.stat-card h2 {
+    color: var(--accent);
+    font-size: 46px;
+    line-height: 1.3;
+}
+
+.stat-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.stat-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-5px);
+}
+
+/* ========================================
+   GENERAL SECTIONS
+======================================== */
+
+.section {
+    max-width: 1400px;
+    margin: auto;
+    padding: 75px 8%;
+}
+
+.section-title {
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 750;
+    margin-bottom: 35px;
+    position: relative;
+    padding-bottom: 15px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 65px;
+    height: 4px;
+    background: var(--accent);
+    border-radius: 10px;
+}
+
+.section > p {
+    color: var(--muted);
+    font-size: 17px;
+    margin-bottom: 16px;
+}
+
+/* ========================================
+   TECHNICAL SKILLS AND PROJECT CARDS
+======================================== */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 28px;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 35px rgba(56, 189, 248, 0.08);
+}
+
+.card h3 {
+    color: var(--accent);
+    font-size: 21px;
+    margin-bottom: 16px;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+/* ========================================
+   PROFESSIONAL EXPERIENCE
+======================================== */
+
+.experience-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    padding: 35px;
+    border-radius: 14px;
+}
+
+.experience-card h3 {
+    color: var(--accent);
+    font-size: 28px;
+}
+
+.experience-card h4 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.duration {
+    color: var(--accent-secondary);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.experience-card ul {
+    padding-left: 22px;
+    margin-top: 20px;
+}
+
+.experience-card li {
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.experience-card li::marker {
+    color: var(--accent);
+}
+
+/* ========================================
+   PROJECT HIGHLIGHTS
+======================================== */
+
+#projects .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card p {
+    flex: 1;
+}
+
+.project-card span {
+    display: block;
+    margin-top: 18px;
+    padding: 10px 14px;
+    background: rgba(56, 189, 248, 0.08);
+    color: var(--accent);
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ========================================
+   BANKING AND PAYMENTS DOMAIN
+======================================== */
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.tags span {
+    padding: 12px 20px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--accent);
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.tags span:hover {
+    border-color: var(--accent);
+    background: rgba(56, 189, 248, 0.1);
+}
+
+/* ========================================
+   AWARDS AND RECOGNITION
+======================================== */
+
+#awards .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* ========================================
+   CONTACT SECTION
+======================================== */
+
+#contact {
+    text-align: center;
+}
+
+#contact .section-title::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.contact-links {
+    justify-content: center;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ========================================
+   CUSTOM SCROLLBAR
+======================================== */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+/* ========================================
+   KEYBOARD ACCESSIBILITY
+======================================== */
+
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
+/* ========================================
+   TABLET RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1024px) {
+
+    .hero {
+        gap: 35px;
+    }
+
+    /* Circular photo for tablet */
+
+    .hero-image img {
+        width: 260px;
+        height: 260px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+}
+
+/* ========================================
+   MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 12px 5%;
+        gap: 8px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 8px 14px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    html {
+        scroll-padding-top: 160px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 6%;
+        min-height: auto;
+    }
+
+    /* Circular photo for mobile */
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .hero h1 {
+        font-size: 46px;
+        letter-spacing: -1px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 6%;
+    }
+
+    .card-grid,
+    #projects .card-grid,
+    #awards .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-card {
+        padding: 22px;
+    }
+
+}
+
+/* ========================================
+   SMALL MOBILE DEVICES
+======================================== */
+
+@media (max-width: 480px) {
+
+    .hero-image img {
+        width: 190px;
+        height: 190px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .hero-content > p:not(.subtitle) {
+        font-size: 15px;
+    }
+
+    .btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+
+}
+
+/* ========================================
+   REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
