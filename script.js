@@ -631,11 +631,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         "Software Development Engineer in Test",
 
-        "Selenium Java Automation Engineer",
-
-        "Playwright TypeScript Engineer",
-
-        "REST API Automation Engineer",
+        "Selenium & Playwright Automation Engineer",
 
         "Banking & Payments QA Engineer"
 
