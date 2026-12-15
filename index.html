@@ -1,12 +1,22 @@
-﻿
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 
 <head>
+
+    <!-- ========================================
+         BASIC CONFIGURATION
+    ========================================= -->
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080e1a">
 
-    <!-- SEO Metadata -->
+    <title>Rakesh Paka | QA Automation Engineer & SDET</title>
+
+    <!-- ========================================
+         SEO METADATA
+    ========================================= -->
+
     <meta name="description"
         content="Rakesh Paka - QA Automation Engineer specialising in Selenium Java, Playwright TypeScript, REST API Automation and Banking & Payments Testing.">
 
@@ -15,63 +25,113 @@
     <meta name="keywords"
         content="Rakesh Paka, QA Automation Engineer, SDET, Selenium, Java, Playwright, TypeScript, REST Assured, Banking, Payments, Infosys">
 
-    <!-- Social Media Metadata -->
-    <meta property="og:title" content="Rakesh Paka | QA Automation Engineer & SDET">
-    <meta property="og:description" content="Quality engineering, scalable automation and reliable payment solutions.">
+    <!-- ========================================
+         SOCIAL MEDIA METADATA
+    ========================================= -->
+
+    <meta property="og:title"
+        content="Rakesh Paka | QA Automation Engineer & SDET">
+
+    <meta property="og:description"
+        content="Quality engineering, scalable automation and reliable payment solutions.">
+
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://rakesh-portfolio-umber.vercel.app/">
-    <meta property="og:image" content="https://rakesh-portfolio-umber.vercel.app/assets/profile.png">
 
-    <meta name="theme-color" content="#080e1a">
+    <meta property="og:url"
+        content="https://rakesh-portfolio-umber.vercel.app/">
 
-    <title>Rakesh Paka | QA Automation Engineer & SDET</title>
+    <meta property="og:image"
+        content="https://rakesh-portfolio-umber.vercel.app/assets/profile.png">
 
-    <!-- Favicon -->
+    <!-- ========================================
+         FAVICON
+    ========================================= -->
+
     <link rel="icon"
         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080e1a'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='28' fill='%2338bdf8'%3ER.P%3C/text%3E%3C/svg%3E">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- ========================================
+         GOOGLE FONTS
+    ========================================= -->
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- Technology Icons -->
+    <!-- ========================================
+         TECHNOLOGY ICONS
+    ========================================= -->
+
     <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
 
-    <!-- Custom CSS -->
+    <!-- ========================================
+         CUSTOM STYLESHEET
+    ========================================= -->
+
     <link rel="stylesheet" href="style.css">
 
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <!-- ========================================
+         JAVASCRIPT LIBRARIES
+    ========================================= -->
 
-    <!-- Custom JavaScript -->
+    <script
+        src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
+        defer>
+    </script>
+
     <script src="script.js" defer></script>
 
 </head>
 
 <body>
 
-    <!-- Accessibility -->
-    <a class="skip-link" href="#main">Skip to content</a>
+    <!-- ========================================
+         ACCESSIBILITY
+    ========================================= -->
 
-    <!-- Scroll Progress -->
-    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <a class="skip-link" href="#main">
+        Skip to content
+    </a>
 
-    <!-- ================= NAVIGATION ================= -->
+    <!-- Scroll Progress Indicator -->
+
+    <div
+        class="scroll-progress"
+        id="scroll-progress"
+        aria-hidden="true">
+    </div>
+
+    <!-- ========================================
+         HEADER & NAVIGATION
+    ========================================= -->
 
     <header>
 
         <nav class="navbar" aria-label="Main navigation">
 
-            <a href="#home" class="logo" aria-label="Rakesh Paka home">
+            <!-- R.P Logo | Home + Refresh -->
+
+            <a
+                href="/"
+                id="home-logo"
+                class="logo"
+                aria-label="Refresh website and return to Home"
+                title="Home">
+
                 R<span>.</span>P
+
             </a>
 
-            <ul class="nav-links" id="nav-links">
+            <!-- Navigation Links -->
 
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -80,12 +140,16 @@
                 <li><a href="#domain">Payments</a></li>
                 <li><a href="#awards">Awards</a></li>
                 <li><a href="#contact">Contact</a></li>
-
             </ul>
+
+            <!-- Navigation Actions -->
 
             <div class="nav-actions">
 
-                <button type="button"
+                <!-- Dark / Light Theme -->
+
+                <button
+                    type="button"
                     id="theme-toggle"
                     class="icon-button"
                     aria-label="Toggle colour theme">
@@ -94,7 +158,10 @@
 
                 </button>
 
-                <button type="button"
+                <!-- Mobile Navigation -->
+
+                <button
+                    type="button"
                     id="menu-toggle"
                     class="icon-button menu-toggle"
                     aria-label="Toggle navigation"
@@ -111,9 +178,15 @@
 
     </header>
 
+    <!-- ========================================
+         MAIN CONTENT
+    ========================================= -->
+
     <main id="main">
 
-        <!-- ================= HERO SECTION ================= -->
+        <!-- ====================================
+             HOME / HERO SECTION
+        ===================================== -->
 
         <section id="home" class="hero">
 
@@ -138,18 +211,21 @@
                     banking & payments solutions.
                 </p>
 
-                <div class="tags hero-tags">
+                <!-- Primary Skills -->
 
+                <div class="tags hero-tags">
                     <span>Selenium Java</span>
                     <span>Playwright TypeScript</span>
                     <span>REST API</span>
                     <span>CI/CD</span>
-
                 </div>
+
+                <!-- Hero Action Buttons -->
 
                 <div class="hero-buttons">
 
-                    <a href="assets/Rakesh_Resume.pdf"
+                    <a
+                        href="assets/Rakesh_Resume.pdf"
                         class="btn primary"
                         download>
 
@@ -167,104 +243,87 @@
 
                 </div>
 
-                <p class="location">
+                <!-- Location -->
 
+                <p class="location">
                     <i data-lucide="map-pin"></i>
                     Hyderabad, India
-
                 </p>
 
             </div>
+
+            <!-- Profile Image -->
 
             <div class="hero-image">
 
                 <div class="profile-frame">
 
-                    <img src="assets/profile.png"
+                    <img
+                        src="assets/profile.png"
                         alt="Professional portrait of Rakesh Paka"
                         fetchpriority="high">
 
                 </div>
 
                 <div class="profile-caption">
-
                     <strong>Quality Engineering Analyst</strong>
-
                     <span>Infosys Limited</span>
-
                 </div>
 
             </div>
 
         </section>
 
-        <!-- ================= CAREER IMPACT ================= -->
+        <!-- ====================================
+             CAREER IMPACT & STATISTICS
+        ===================================== -->
 
-        <section class="stats" id="impact" aria-label="Career impact">
+        <section
+            class="stats"
+            id="impact"
+            aria-label="Career impact">
 
             <div class="stat-card">
-
                 <i data-lucide="briefcase"></i>
-
                 <h2 data-count="5">5</h2>
-
                 <p>Years of Experience</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="code-2"></i>
-
                 <h2 data-count="2">2</h2>
-
                 <p>Years in Playwright</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="zap"></i>
-
                 <h2 data-count="40" data-suffix="%">40%</h2>
-
                 <p>Faster Automation Scripting</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="bug"></i>
-
                 <h2 data-count="45" data-suffix="%">45%</h2>
-
                 <p>Reduction in Issue-Resolution Latency</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="monitor"></i>
-
                 <h2 data-count="60" data-suffix="%">60%</h2>
-
                 <p>Improved Compatibility Coverage</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="check-circle"></i>
-
                 <h2 data-count="23" data-suffix="+">23+</h2>
-
                 <p>Major Enhancements Tested</p>
-
             </div>
 
         </section>
 
-        <!-- ================= ABOUT ME ================= -->
+        <!-- ====================================
+             ABOUT ME
+        ===================================== -->
 
         <section id="about" class="section reveal">
 
@@ -310,17 +369,11 @@
                     <h3>What I Bring</h3>
 
                     <ul>
-
                         <li>Scalable test automation frameworks</li>
-
                         <li>API and database validation</li>
-
                         <li>Enterprise payments domain expertise</li>
-
                         <li>AI-assisted engineering productivity</li>
-
                         <li>Agile collaboration and quality ownership</li>
-
                     </ul>
 
                 </div>
@@ -329,13 +382,17 @@
 
         </section>
 
-        <!-- ================= TECHNICAL SKILLS ================= -->
+        <!-- ====================================
+             TECHNICAL SKILLS
+        ===================================== -->
 
         <section id="skills" class="section reveal">
 
             <p class="eyebrow">02 / TOOLKIT</p>
 
-            <h2 class="section-title">Technical Expertise</h2>
+            <h2 class="section-title">
+                Technical Expertise
+            </h2>
 
             <p class="section-description">
                 Tools and technologies I use to deliver reliable software.
@@ -346,80 +403,72 @@
             <div class="tech-grid">
 
                 <div class="tech-card">
-
-                    <i class="devicon-selenium-original colored"
-                        aria-hidden="true"></i>
-
+                    <i
+                        class="devicon-selenium-original colored"
+                        aria-hidden="true">
+                    </i>
                     <span>Selenium</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i class="devicon-java-plain colored"
-                        aria-hidden="true"></i>
-
+                    <i
+                        class="devicon-java-plain colored"
+                        aria-hidden="true">
+                    </i>
                     <span>Java</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i class="devicon-playwright-plain colored"
-                        aria-hidden="true"></i>
-
+                    <i
+                        class="devicon-playwright-plain colored"
+                        aria-hidden="true">
+                    </i>
                     <span>Playwright</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i class="devicon-typescript-plain colored"
-                        aria-hidden="true"></i>
-
+                    <i
+                        class="devicon-typescript-plain colored"
+                        aria-hidden="true">
+                    </i>
                     <span>TypeScript</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i class="devicon-cucumber-plain colored"
-                        aria-hidden="true"></i>
-
+                    <i
+                        class="devicon-cucumber-plain colored"
+                        aria-hidden="true">
+                    </i>
                     <span>Cucumber</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i class="devicon-postman-plain colored"
-                        aria-hidden="true"></i>
-
+                    <i
+                        class="devicon-postman-plain colored"
+                        aria-hidden="true">
+                    </i>
                     <span>Postman</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i class="devicon-jenkins-plain colored"
-                        aria-hidden="true"></i>
-
+                    <i
+                        class="devicon-jenkins-plain colored"
+                        aria-hidden="true">
+                    </i>
                     <span>Jenkins</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i class="devicon-git-plain colored"
-                        aria-hidden="true"></i>
-
+                    <i
+                        class="devicon-git-plain colored"
+                        aria-hidden="true">
+                    </i>
                     <span>Git</span>
-
                 </div>
 
             </div>
 
-            <!-- Skill Categories -->
+            <!-- Technical Skill Categories -->
 
             <div class="card-grid">
 
@@ -505,7 +554,9 @@
 
         </section>
 
-        <!-- ================= EXPERIENCE ================= -->
+        <!-- ====================================
+             PROFESSIONAL EXPERIENCE
+        ===================================== -->
 
         <section id="experience" class="section reveal">
 
@@ -519,14 +570,13 @@
 
                 <article class="experience-card">
 
+                    <!-- Company & Designation -->
+
                     <div class="experience-header">
 
                         <div>
-
                             <h3>Infosys Limited</h3>
-
                             <h4>Quality Engineering Analyst</h4>
-
                         </div>
 
                         <p class="duration">
@@ -535,13 +585,15 @@
 
                     </div>
 
-                    <p class="client">
+                    <!-- Client & Domain -->
 
+                    <p class="client">
                         Client: Westpac |
                         Banking & Payments Portfolio |
                         Hyderabad, India
-
                     </p>
+
+                    <!-- Roles & Responsibilities -->
 
                     <ul>
 
@@ -613,13 +665,17 @@
 
         </section>
 
-        <!-- ================= PROJECTS ================= -->
+        <!-- ====================================
+             PROJECT HIGHLIGHTS
+        ===================================== -->
 
         <section id="projects" class="section reveal">
 
             <p class="eyebrow">04 / SELECTED WORK</p>
 
-            <h2 class="section-title">Project Highlights</h2>
+            <h2 class="section-title">
+                Project Highlights
+            </h2>
 
             <p class="section-description">
                 Professional project summaries showcasing my
@@ -628,7 +684,7 @@
 
             <div class="card-grid project-grid">
 
-                <!-- Project 1 -->
+                <!-- Project 01: Enterprise Payments -->
 
                 <article class="card project-card">
 
@@ -647,16 +703,14 @@
                     </p>
 
                     <div class="tags">
-
                         <span>Selenium</span>
                         <span>Java</span>
                         <span>Cucumber</span>
-
                     </div>
 
                 </article>
 
-                <!-- Project 2 -->
+                <!-- Project 02: Playwright Migration -->
 
                 <article class="card project-card">
 
@@ -679,16 +733,14 @@
                     </p>
 
                     <div class="tags">
-
                         <span>Playwright</span>
                         <span>TypeScript</span>
                         <span>GenAI</span>
-
                     </div>
 
                 </article>
 
-                <!-- Project 3 -->
+                <!-- Project 03: REST API Automation -->
 
                 <article class="card project-card">
 
@@ -707,16 +759,14 @@
                     </p>
 
                     <div class="tags">
-
                         <span>REST Assured</span>
                         <span>Postman</span>
                         <span>SQL</span>
-
                     </div>
 
                 </article>
 
-                <!-- Project 4 -->
+                <!-- Project 04: CI/CD Automation -->
 
                 <article class="card project-card">
 
@@ -735,11 +785,9 @@
                     </p>
 
                     <div class="tags">
-
                         <span>Jenkins</span>
                         <span>Git</span>
                         <span>Maven</span>
-
                     </div>
 
                 </article>
@@ -748,7 +796,9 @@
 
         </section>
 
-        <!-- ================= BANKING & PAYMENTS ================= -->
+        <!-- ====================================
+             BANKING & PAYMENTS
+        ===================================== -->
 
         <section id="domain" class="section reveal">
 
@@ -765,31 +815,22 @@
                 from initiation to reconciliation.
             </p>
 
+            <!-- Payments Domain Tags -->
+
             <div class="tags domain-tags">
-
                 <span>ISO 20022</span>
-
                 <span>SWIFT Messaging</span>
-
                 <span>NPP</span>
-
                 <span>PayTo</span>
-
                 <span>POBO</span>
-
                 <span>Cross-Border Payments</span>
-
                 <span>Wire Payments</span>
-
                 <span>Real-Time Clearing</span>
-
                 <span>Payment Reconciliation</span>
-
                 <span>Finacle</span>
-
             </div>
 
-            <!-- Payment Workflow -->
+            <!-- End-to-End Payment Workflow -->
 
             <div class="card workflow-card">
 
@@ -802,53 +843,33 @@
                 <ol class="payment-flow">
 
                     <li>
-
                         <i data-lucide="credit-card"></i>
-
                         <strong>Payment Initiation</strong>
-
                         <span>UI & Input Validation</span>
-
                     </li>
 
                     <li>
-
                         <i data-lucide="network"></i>
-
                         <strong>API Processing</strong>
-
                         <span>Payload & Response Checks</span>
-
                     </li>
 
                     <li>
-
                         <i data-lucide="server"></i>
-
                         <strong>Payment Hub</strong>
-
                         <span>Business Rules & ISO 20022 Validation</span>
-
                     </li>
 
                     <li>
-
                         <i data-lucide="arrow-left-right"></i>
-
                         <strong>Clearing & Settlement</strong>
-
                         <span>Transaction Status Checks</span>
-
                     </li>
 
                     <li>
-
                         <i data-lucide="database"></i>
-
                         <strong>Reconciliation</strong>
-
                         <span>Database & E2E Validation</span>
-
                     </li>
 
                 </ol>
@@ -857,7 +878,9 @@
 
         </section>
 
-        <!-- ================= AWARDS ================= -->
+        <!-- ====================================
+             AWARDS & RECOGNITION
+        ===================================== -->
 
         <section id="awards" class="section reveal">
 
@@ -874,7 +897,7 @@
 
             <div class="card-grid awards-grid">
 
-                <!-- Award 1 -->
+                <!-- Award 01: Westpac GEM -->
 
                 <article class="card award-card">
 
@@ -892,7 +915,7 @@
 
                 </article>
 
-                <!-- Award 2 -->
+                <!-- Award 02: Rising Star -->
 
                 <article class="card award-card">
 
@@ -910,7 +933,7 @@
 
                 </article>
 
-                <!-- Award 3 -->
+                <!-- Award 03: Insta Award -->
 
                 <article class="card award-card">
 
@@ -931,7 +954,9 @@
 
         </section>
 
-        <!-- ================= EDUCATION ================= -->
+        <!-- ====================================
+             EDUCATION
+        ===================================== -->
 
         <section id="education" class="section reveal">
 
@@ -960,19 +985,24 @@
 
         </section>
 
-        <!-- ================= CONTACT ================= -->
+        <!-- ====================================
+             CONTACT
+        ===================================== -->
 
         <section id="contact" class="section reveal">
 
             <p class="eyebrow">08 / CONTACT</p>
 
-            <h2 class="section-title">Let's Connect</h2>
+            <h2 class="section-title">
+                Let's Connect
+            </h2>
 
             <div class="contact-grid">
 
                 <!-- Email -->
 
-                <a href="mailto:rakeshpaka33@gmail.com"
+                <a
+                    href="mailto:rakeshpaka33@gmail.com"
                     class="contact-card">
 
                     <div class="contact-card-header">
@@ -981,8 +1011,10 @@
 
                         <span>Email</span>
 
-                        <i data-lucide="arrow-up-right"
-                            class="contact-arrow"></i>
+                        <i
+                            data-lucide="arrow-up-right"
+                            class="contact-arrow">
+                        </i>
 
                     </div>
 
@@ -992,7 +1024,8 @@
 
                 <!-- Mobile -->
 
-                <a href="tel:+919100476505"
+                <a
+                    href="tel:+919100476505"
                     class="contact-card">
 
                     <div class="contact-card-header">
@@ -1001,8 +1034,10 @@
 
                         <span>Mobile</span>
 
-                        <i data-lucide="arrow-up-right"
-                            class="contact-arrow"></i>
+                        <i
+                            data-lucide="arrow-up-right"
+                            class="contact-arrow">
+                        </i>
 
                     </div>
 
@@ -1012,7 +1047,8 @@
 
                 <!-- LinkedIn -->
 
-                <a href="https://www.linkedin.com/in/rakeshpaka/"
+                <a
+                    href="https://www.linkedin.com/in/rakeshpaka/"
                     class="contact-card"
                     target="_blank"
                     rel="noopener noreferrer">
@@ -1023,8 +1059,10 @@
 
                         <span>LinkedIn</span>
 
-                        <i data-lucide="arrow-up-right"
-                            class="contact-arrow"></i>
+                        <i
+                            data-lucide="arrow-up-right"
+                            class="contact-arrow">
+                        </i>
 
                     </div>
 
@@ -1032,9 +1070,10 @@
 
                 </a>
 
-                <!-- Resume -->
+                <!-- Resume Download -->
 
-                <a href="assets/Rakesh_Resume.pdf"
+                <a
+                    href="assets/Rakesh_Resume.pdf"
                     class="contact-card"
                     download>
 
@@ -1044,8 +1083,10 @@
 
                         <span>Resume</span>
 
-                        <i data-lucide="arrow-up-right"
-                            class="contact-arrow"></i>
+                        <i
+                            data-lucide="arrow-up-right"
+                            class="contact-arrow">
+                        </i>
 
                     </div>
 
@@ -1054,6 +1095,8 @@
                 </a>
 
             </div>
+
+            <!-- Preferred Locations -->
 
             <p class="contact-location">
 
@@ -1067,7 +1110,9 @@
 
     </main>
 
-    <!-- ================= FOOTER ================= -->
+    <!-- ========================================
+         FOOTER
+    ========================================= -->
 
     <footer>
 
@@ -1082,9 +1127,12 @@
 
     </footer>
 
-    <!-- ================= BACK TO TOP ================= -->
+    <!-- ========================================
+         BACK TO TOP
+    ========================================= -->
 
-    <a href="#home"
+    <a
+        href="#home"
         id="back-to-top"
         class="back-to-top"
         aria-label="Back to top">
