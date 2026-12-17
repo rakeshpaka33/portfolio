@@ -2343,3 +2343,38 @@ body.light-theme .btn.primary,
    END OF PORTFOLIO 2.0 STYLESHEET
    DESIGNED BY RAKESH PAKA
 ================================================== */
+
+/* ========================================
+   SCROLLBAR CUSTOMISATION
+======================================== */
+
+/* Remove top scroll progress line */
+
+#scroll-progress,
+.scroll-progress {
+    display: none !important;
+}
+
+/* Right-side scrollbar */
+
+html {
+    scrollbar-width: thin;
+    scrollbar-color: #ffffff transparent;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ffffff;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #e2e8f0;
+}
