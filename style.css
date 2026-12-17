@@ -1,10 +1,8 @@
-
 /* ==================================================
    RAKESH PAKA | PREMIUM PORTFOLIO 2.0
    QA AUTOMATION ENGINEER | SDET
    APPLE-INSPIRED LIQUID GLASS UI
 ================================================== */
-
 
 /* ==================================================
    01. DARK THEME VARIABLES
@@ -64,7 +62,6 @@
     --max-width: 1320px;
 }
 
-
 /* ==================================================
    02. LIGHT THEME VARIABLES
 ================================================== */
@@ -115,7 +112,6 @@ body.light-theme,
         transparent 70%
     );
 }
-
 
 /* ==================================================
    03. GLOBAL RESET & TYPOGRAPHY
@@ -198,7 +194,6 @@ svg {
     color: var(--background);
 }
 
-
 /* ==================================================
    04. ACCESSIBILITY
 ================================================== */
@@ -210,10 +205,8 @@ svg {
     z-index: 9999;
 
     padding: 12px 20px;
-
     background: var(--accent);
     color: var(--background);
-
     border-radius: 10px;
     font-weight: 700;
 }
@@ -228,7 +221,6 @@ button:focus-visible {
     outline-offset: 5px;
 }
 
-
 /* ==================================================
    05. SCROLL PROGRESS INDICATOR
 ================================================== */
@@ -237,17 +229,13 @@ button:focus-visible {
     position: fixed;
     top: 0;
     left: 0;
-
     width: 0;
     height: 3px;
-
     background: var(--gradient);
     box-shadow: 0 0 12px var(--accent);
-
     z-index: 2000;
     pointer-events: none;
 }
-
 
 /* ==================================================
    06. SHARED LIQUID GLASS COMPONENTS
@@ -288,7 +276,6 @@ button:focus-visible {
     -webkit-backdrop-filter: blur(24px) saturate(160%);
 }
 
-
 /* ==================================================
    07. HEADER & NAVIGATION
 ================================================== */
@@ -308,7 +295,6 @@ header {
 
 .navbar {
     position: relative;
-
     max-width: var(--max-width);
     margin: auto;
     padding: 16px 5%;
@@ -318,7 +304,6 @@ header {
     justify-content: space-between;
     gap: 16px;
 }
-
 
 /* ==================================================
    08. R.P LIQUID GLASS LOGO
@@ -385,7 +370,6 @@ header {
 
 .logo:hover {
     transform: scale(1.08);
-
     border-color: rgba(var(--accent-rgb), 0.55);
 
     box-shadow:
@@ -395,14 +379,12 @@ header {
 
 .logo:active {
     transform: scale(0.88);
-
     background: var(--glass-active);
 
     box-shadow:
         inset 0 2px 8px var(--glass-reflection),
         0 0 15px rgba(var(--accent-rgb), 0.12);
 }
-
 
 /* ==================================================
    09. LIQUID GLASS NAVIGATION CAPSULE
@@ -414,7 +396,6 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-
     flex-direction: row;
     flex-wrap: nowrap;
 
@@ -469,11 +450,9 @@ header {
     transform: scale(0.94);
 }
 
-
 /* Sliding Liquid Glass Indicator */
 
 @media (min-width: 901px) {
-
     .nav-links.glass-ready::before {
         content: '';
 
@@ -513,9 +492,7 @@ header {
         background: transparent;
         color: var(--text);
     }
-
 }
-
 
 /* ==================================================
    10. THEME TOGGLE & MOBILE MENU
@@ -537,9 +514,7 @@ header {
     justify-content: center;
 
     flex-shrink: 0;
-
     padding: 0;
-
     border-radius: 50%;
     color: var(--text);
 
@@ -578,14 +553,12 @@ header {
     display: none;
 }
 
-
 /* ==================================================
    11. HERO SECTION
 ================================================== */
 
 .hero {
     position: relative;
-
     max-width: var(--max-width);
     min-height: 75vh;
 
@@ -627,7 +600,6 @@ header {
     height: 8px;
 
     flex-shrink: 0;
-
     border-radius: 50%;
     background: var(--success);
 
@@ -635,7 +607,6 @@ header {
 }
 
 @keyframes status-pulse {
-
     0%,
     100% {
         box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4);
@@ -644,12 +615,10 @@ header {
     50% {
         box-shadow: 0 0 0 6px rgba(34, 197, 94, 0);
     }
-
 }
 
 .subtitle {
     color: var(--accent);
-
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 5px;
@@ -678,9 +647,7 @@ header {
 
 .hero h2 {
     min-height: 40px;
-
     color: var(--accent-secondary);
-
     font-size: clamp(20px, 2.5vw, 30px);
     font-weight: 600;
 
@@ -696,12 +663,10 @@ header {
     line-height: 1.85;
 }
 
-
 /* Typing Animation */
 
 #typing-text.typing::after {
     content: '|';
-
     margin-left: 4px;
     color: var(--accent);
 
@@ -709,13 +674,10 @@ header {
 }
 
 @keyframes cursor-blink {
-
     50% {
         opacity: 0;
     }
-
 }
-
 
 /* ==================================================
    12. PROFILE PHOTO
@@ -738,7 +700,6 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
-
     padding: 9px;
 
     background:
@@ -773,11 +734,9 @@ header {
 }
 
 @keyframes rotate-ring {
-
     to {
         transform: rotate(360deg);
     }
-
 }
 
 .profile-frame img {
@@ -808,9 +767,7 @@ header {
 
 .profile-caption {
     padding: 14px 24px;
-
     border-radius: 18px;
-
     text-align: center;
 }
 
@@ -823,13 +780,11 @@ header {
 
 .profile-caption span {
     display: block;
-
     margin-top: 3px;
 
     color: var(--accent);
     font-size: 13px;
 }
-
 
 /* ==================================================
    13. LIQUID GLASS BUTTONS
@@ -854,7 +809,6 @@ header {
 
     min-height: 48px;
     padding: 13px 23px;
-
     overflow: hidden;
 
     border: 1px solid transparent;
@@ -905,13 +859,11 @@ body.light-theme .btn.primary,
 
     color: var(--accent);
     border-color: var(--glass-border);
-
     box-shadow: var(--glass-shadow);
 }
 
 .btn.secondary:hover {
     transform: translateY(-3px);
-
     background: var(--glass-active);
     border-color: var(--accent);
 }
@@ -919,7 +871,6 @@ body.light-theme .btn.primary,
 .btn:active {
     transform: scale(0.95);
 }
-
 
 /* ==================================================
    14. LOCATION
@@ -942,7 +893,6 @@ body.light-theme .btn.primary,
     color: var(--accent);
 }
 
-
 /* ==================================================
    15. TECHNOLOGY TAGS
 ================================================== */
@@ -956,7 +906,6 @@ body.light-theme .btn.primary,
 .tags span {
     display: inline-flex;
     align-items: center;
-
     padding: 7px 13px;
 
     background:
@@ -967,7 +916,6 @@ body.light-theme .btn.primary,
     border-radius: 50px;
 
     color: var(--accent);
-
     font-size: 12px;
     font-weight: 600;
 
@@ -979,7 +927,6 @@ body.light-theme .btn.primary,
 
 .tags span:hover {
     transform: translateY(-2px);
-
     background: var(--glass-active);
     border-color: var(--accent);
 }
@@ -987,7 +934,6 @@ body.light-theme .btn.primary,
 .hero-tags {
     margin-top: 23px;
 }
-
 
 /* ==================================================
    16. CAREER IMPACT DASHBOARD
@@ -1009,9 +955,7 @@ body.light-theme .btn.primary,
     overflow: hidden;
 
     padding: 24px 12px;
-
     border-radius: 20px;
-
     text-align: center;
 
     transition:
@@ -1037,7 +981,6 @@ body.light-theme .btn.primary,
 .stat-card > svg {
     width: 23px;
     height: 23px;
-
     color: var(--accent);
     margin-bottom: 10px;
 }
@@ -1055,18 +998,15 @@ body.light-theme .btn.primary,
     margin-top: 10px;
 
     color: var(--muted);
-
     font-size: 12px;
     line-height: 1.5;
 }
 
 .stat-card:hover {
     transform: translateY(-5px);
-
     border-color: var(--accent);
     box-shadow: var(--glow);
 }
-
 
 /* ==================================================
    17. GENERAL SECTIONS
@@ -1074,7 +1014,6 @@ body.light-theme .btn.primary,
 
 .section {
     max-width: var(--max-width);
-
     margin: auto;
     padding: 65px 6%;
 }
@@ -1083,7 +1022,6 @@ body.light-theme .btn.primary,
     margin-bottom: 12px;
 
     color: var(--accent);
-
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -1116,7 +1054,6 @@ body.light-theme .btn.primary,
 
 .section-description {
     max-width: 750px;
-
     margin-bottom: 30px;
 
     color: var(--muted);
@@ -1126,7 +1063,6 @@ body.light-theme .btn.primary,
 .section > p:not(.eyebrow) {
     color: var(--muted);
 }
-
 
 /* ==================================================
    18. ABOUT SECTION
@@ -1181,7 +1117,6 @@ body.light-theme .btn.primary,
     font-weight: 700;
 }
 
-
 /* ==================================================
    19. PREMIUM LIQUID GLASS CARDS
 ================================================== */
@@ -1197,7 +1132,6 @@ body.light-theme .btn.primary,
     min-width: 0;
 
     padding: 28px;
-
     border-radius: var(--radius);
 
     transition:
@@ -1228,18 +1162,15 @@ body.light-theme .btn.primary,
     margin-bottom: 12px;
 
     color: var(--text);
-
     font-size: 20px;
     font-weight: 600;
 }
 
 .card p {
     color: var(--muted);
-
     font-size: 14px;
     line-height: 1.8;
 }
-
 
 /* ==================================================
    20. TECHNOLOGY LOGO GRID
@@ -1283,7 +1214,6 @@ body.light-theme .btn.primary,
 
     font-size: 12px;
     font-weight: 600;
-
     text-align: center;
 }
 
@@ -1301,7 +1231,6 @@ body.light-theme .btn.primary,
 .tech-card:hover span {
     color: var(--accent);
 }
-
 
 /* ==================================================
    21. PROFESSIONAL EXPERIENCE
@@ -1330,7 +1259,6 @@ body.light-theme .btn.primary,
     position: relative;
 
     padding: 35px;
-
     border-radius: var(--radius);
 }
 
@@ -1366,14 +1294,12 @@ body.light-theme .btn.primary,
     margin-bottom: 6px;
 
     color: var(--accent);
-
     font-size: 28px;
     font-weight: 700;
 }
 
 .experience-card h4 {
     color: var(--text);
-
     font-size: 18px;
     font-weight: 500;
 }
@@ -1386,7 +1312,6 @@ body.light-theme .btn.primary,
     border-radius: 50px;
 
     color: var(--accent);
-
     font-size: 12px;
     font-weight: 600;
 }
@@ -1412,7 +1337,6 @@ body.light-theme .btn.primary,
     margin-bottom: 14px;
 
     color: var(--muted);
-
     font-size: 14px;
     line-height: 1.85;
 }
@@ -1434,7 +1358,6 @@ body.light-theme .btn.primary,
     background: var(--accent);
     border-radius: 50%;
 }
-
 
 /* ==================================================
    22. PROJECT SHOWCASE
@@ -1461,7 +1384,6 @@ body.light-theme .btn.primary,
     margin-bottom: 9px;
 
     color: var(--accent);
-
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 1.8px;
@@ -1480,11 +1402,9 @@ body.light-theme .btn.primary,
     margin-top: 15px;
 
     color: var(--success);
-
     font-size: 13px;
     font-weight: 700;
 }
-
 
 /* ==================================================
    23. BANKING & PAYMENTS
@@ -1528,7 +1448,6 @@ body.light-theme .btn.primary,
 
     min-height: 160px;
     padding: 22px 12px;
-
     border-radius: 18px;
 
     text-align: center;
@@ -1561,25 +1480,21 @@ body.light-theme .btn.primary,
 
 .payment-flow strong {
     color: var(--text);
-
     font-size: 13px;
     line-height: 1.5;
 }
 
 .payment-flow span {
     color: var(--muted);
-
     font-size: 11px;
     line-height: 1.6;
 }
 
 .payment-flow li:hover {
     transform: translateY(-4px);
-
     border-color: var(--accent);
     box-shadow: var(--glow);
 }
-
 
 /* ==================================================
    24. AWARDS & RECOGNITION
@@ -1600,11 +1515,9 @@ body.light-theme .btn.primary,
 .award-card > svg {
     width: 42px;
     height: 42px;
-
     margin-bottom: 20px;
 
     color: var(--gold);
-
     filter: drop-shadow(
         0 0 12px rgba(251, 191, 36, 0.20)
     );
@@ -1618,7 +1531,6 @@ body.light-theme .btn.primary,
     margin-bottom: 12px;
 
     color: var(--accent);
-
     font-size: 13px;
     font-weight: 600;
 }
@@ -1630,14 +1542,12 @@ body.light-theme .btn.primary,
         0 0 30px rgba(251, 191, 36, 0.08);
 }
 
-
 /* ==================================================
    25. EDUCATION
 ================================================== */
 
 .education-card {
     max-width: 100%;
-
     border-left: 3px solid var(--accent);
 }
 
@@ -1654,7 +1564,6 @@ body.light-theme .btn.primary,
     margin-top: 5px;
 }
 
-
 /* ==================================================
    26. COMPACT CONTACT SECTION
 ================================================== */
@@ -1664,7 +1573,6 @@ body.light-theme .btn.primary,
     padding-bottom: 30px;
 
     margin-bottom: 10px;
-
     text-align: center;
 }
 
@@ -1679,12 +1587,10 @@ body.light-theme .btn.primary,
 
 #contact .section-title::after {
     left: 50%;
-
     width: 40px;
 
     transform: translateX(-50%);
 }
-
 
 /* Contact Availability */
 
@@ -1697,7 +1603,6 @@ body.light-theme .btn.primary,
     margin-bottom: 25px;
 
     color: var(--success);
-
     font-size: 13px;
     font-weight: 600;
 }
@@ -1707,11 +1612,11 @@ body.light-theme .btn.primary,
     height: 7px;
 }
 
-
 /* Contact Grid */
 
 .contact-grid {
     display: grid;
+
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-auto-rows: 1fr;
     gap: 10px;
@@ -1721,7 +1626,6 @@ body.light-theme .btn.primary,
 
     margin: 0 auto;
 }
-
 
 /* Contact Cards */
 
@@ -1735,7 +1639,6 @@ body.light-theme .btn.primary,
     min-height: 75px;
 
     padding: 12px 16px;
-
     border-radius: 16px;
 
     text-align: left;
@@ -1762,7 +1665,6 @@ body.light-theme .btn.primary,
 
 .contact-card-header span {
     color: var(--muted);
-
     font-size: 12px;
     font-weight: 500;
 }
@@ -1770,7 +1672,6 @@ body.light-theme .btn.primary,
 .contact-card-header .contact-arrow {
     width: 14px;
     height: 14px;
-
     margin-left: auto;
 
     color: var(--accent);
@@ -1782,7 +1683,6 @@ body.light-theme .btn.primary,
     display: block;
 
     color: var(--text);
-
     font-size: 14px;
     font-weight: 600;
     line-height: 1.5;
@@ -1811,7 +1711,6 @@ body.light-theme .btn.primary,
     transform: scale(0.98);
 }
 
-
 /* Preferred Locations */
 
 #contact .contact-location {
@@ -1833,28 +1732,39 @@ body.light-theme .btn.primary,
     color: var(--accent);
 }
 
-
 /* ==================================================
-   27. FOOTER
+   27. TRANSPARENT LIQUID GLASS FOOTER
 ================================================== */
 
-footer {
-    padding: 25px 20px;
+.glass-footer {
+    width: calc(100% - 40px);
+    max-width: 800px;
 
-    background: var(--glass-card);
-    border-top: 1px solid var(--glass-border);
+    margin: 0 auto 25px;
+    padding: 22px 20px;
 
-    color: var(--muted);
+    background:
+        var(--glass-gradient),
+        var(--glass-background);
+
+    border: 1px solid var(--glass-border);
+    border-radius: 24px;
+
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+
+    box-shadow: var(--glass-shadow);
+
+    color: var(--text);
     font-size: 13px;
-
     text-align: center;
 }
 
-footer p + p {
+.glass-footer p + p {
     margin-top: 7px;
+    color: var(--muted);
     font-size: 12px;
 }
-
 
 /* ==================================================
    28. LIQUID GLASS BACK-TO-TOP BUTTON
@@ -1911,7 +1821,6 @@ footer p + p {
     height: 20px;
 }
 
-
 /* ==================================================
    29. SMOOTH SCROLL REVEAL ANIMATIONS
 ================================================== */
@@ -1923,7 +1832,6 @@ footer p + p {
 
 .js-enabled .reveal {
     opacity: 0;
-
     transform: translateY(25px) scale(0.99);
 
     transition:
@@ -1935,10 +1843,8 @@ footer p + p {
 .js-enabled .reveal.active,
 .js-enabled .reveal.show {
     opacity: 1;
-
     transform: translateY(0) scale(1);
 }
-
 
 /* ==================================================
    30. CUSTOM SCROLLBAR
@@ -1966,16 +1872,13 @@ footer p + p {
     background: var(--accent);
 }
 
-
 /* ==================================================
    31. RESPONSIVE DESIGN
 ================================================== */
 
-
 /* Large Tablets & Small Laptops */
 
 @media (max-width: 1100px) {
-
     .navbar {
         gap: 12px;
     }
@@ -2012,14 +1915,11 @@ footer p + p {
     .payment-flow li::after {
         display: none;
     }
-
 }
-
 
 /* Tablets & Mobile Navigation */
 
 @media (max-width: 900px) {
-
     .navbar {
         flex-wrap: wrap;
     }
@@ -2035,7 +1935,6 @@ footer p + p {
         gap: 8px;
 
         padding: 10px;
-
         border-radius: 22px;
     }
 
@@ -2099,13 +1998,11 @@ footer p + p {
         padding: 12px 16px;
 
         font-size: 14px;
-
         border-radius: 12px;
     }
 
     .hero {
         grid-template-columns: 1.2fr 1fr;
-
         gap: 25px;
         min-height: auto;
     }
@@ -2138,14 +2035,11 @@ footer p + p {
         padding-top: 55px;
         padding-bottom: 55px;
     }
-
 }
-
 
 /* Mobile Devices */
 
 @media (max-width: 768px) {
-
     :root {
         --glass-height: 44px;
     }
@@ -2346,25 +2240,21 @@ footer p + p {
         width: 42px;
         height: 42px;
     }
-
 }
-
 
 /* Contact Mobile Layout */
 
 @media (max-width: 600px) {
-
     #contact {
         padding-top: 30px;
         padding-bottom: 30px;
-
         margin-bottom: 10px;
     }
 
     .contact-grid {
         grid-template-columns: 1fr;
-
         max-width: 380px;
+
         gap: 10px;
     }
 
@@ -2381,14 +2271,11 @@ footer p + p {
         margin-top: 14px;
         font-size: 12px;
     }
-
 }
-
 
 /* Small Mobile Devices */
 
 @media (max-width: 480px) {
-
     .hero {
         padding-top: 35px;
     }
@@ -2451,16 +2338,13 @@ footer p + p {
     .card {
         padding: 20px;
     }
-
 }
-
 
 /* ==================================================
    32. TOUCH DEVICE OPTIMISATION
 ================================================== */
 
 @media (hover: none) {
-
     .card:hover,
     .stat-card:hover,
     .tech-card:hover,
@@ -2472,16 +2356,13 @@ footer p + p {
     .profile-frame:hover img {
         transform: none;
     }
-
 }
-
 
 /* ==================================================
    33. REDUCED MOTION ACCESSIBILITY
 ================================================== */
 
 @media (prefers-reduced-motion: reduce) {
-
     html {
         scroll-behavior: auto;
     }
@@ -2504,9 +2385,7 @@ footer p + p {
     .navbar .icon-button:active {
         transform: none;
     }
-
 }
-
 
 /* ==================================================
    END OF PORTFOLIO 2.0 STYLESHEET
