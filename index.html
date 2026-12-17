@@ -1,21 +1,13 @@
-﻿<!DOCTYPE html>
+﻿
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-
-    <!-- ========================================
-         BASIC CONFIGURATION
-    ========================================= -->
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#080e1a">
 
-    <title>Rakesh Paka | QA Automation Engineer & SDET</title>
-
-    <!-- ========================================
-         SEO METADATA
-    ========================================= -->
+    <title>Rakesh Paka | QA Automation Engineer &amp; SDET</title>
 
     <meta name="description"
         content="Rakesh Paka - QA Automation Engineer specialising in Selenium Java, Playwright TypeScript, REST API Automation and Banking & Payments Testing.">
@@ -25,114 +17,52 @@
     <meta name="keywords"
         content="Rakesh Paka, QA Automation Engineer, SDET, Selenium, Java, Playwright, TypeScript, REST Assured, Banking, Payments, Infosys">
 
-    <!-- ========================================
-         SOCIAL MEDIA METADATA
-    ========================================= -->
-
     <meta property="og:title"
         content="Rakesh Paka | QA Automation Engineer & SDET">
-
     <meta property="og:description"
         content="Quality engineering, scalable automation and reliable payment solutions.">
-
     <meta property="og:type" content="website">
-
     <meta property="og:url"
         content="https://rakesh-portfolio-umber.vercel.app/">
-
     <meta property="og:image"
         content="https://rakesh-portfolio-umber.vercel.app/assets/profile.png">
-
-    <!-- ========================================
-         FAVICON
-    ========================================= -->
 
     <link rel="icon"
         href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080e1a'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-weight='bold' font-size='28' fill='%2338bdf8'%3ER.P%3C/text%3E%3C/svg%3E">
 
-    <!-- ========================================
-         GOOGLE FONTS
-    ========================================= -->
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
         rel="stylesheet">
 
-    <!-- ========================================
-         TECHNOLOGY ICONS
-    ========================================= -->
-
     <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
 
-    <!-- ========================================
-         CUSTOM STYLESHEET
-    ========================================= -->
-
     <link rel="stylesheet" href="style.css">
 
-    <!-- ========================================
-         JAVASCRIPT LIBRARIES
-    ========================================= -->
-
-    <script
-        src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"
-        defer>
-    </script>
-
+    <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
     <script src="script.js" defer></script>
 
 </head>
 
 <body>
 
-    <!-- ========================================
-         ACCESSIBILITY
-    ========================================= -->
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <a class="skip-link" href="#main">
-        Skip to content
-    </a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Scroll Progress Indicator -->
-
-    <div
-        class="scroll-progress"
-        id="scroll-progress"
-        aria-hidden="true">
-    </div>
-
-    <!-- ========================================
-         HEADER & NAVIGATION
-    ========================================= -->
+    <!-- Navigation -->
 
     <header>
-
         <nav class="navbar" aria-label="Main navigation">
 
-            <!-- R.P Logo | Home + Refresh -->
-
-            <a
-                href="/"
-                id="home-logo"
-                class="logo"
+            <a href="/" id="home-logo" class="logo"
                 aria-label="Refresh website and return to Home"
-                title="Home">
-
-                R<span>.</span>P
-
-            </a>
-
-            <!-- Navigation Links -->
+                title="Home">R<span>.</span>P</a>
 
             <ul class="nav-links" id="nav-links">
-
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -141,54 +71,30 @@
                 <li><a href="#domain">Domain</a></li>
                 <li><a href="#awards">Awards</a></li>
                 <li><a href="#contact">Contact</a></li>
-
             </ul>
-
-            <!-- Navigation Actions -->
 
             <div class="nav-actions">
 
-                <!-- Dark / Light Theme -->
-
-                <button
-                    type="button"
-                    id="theme-toggle"
-                    class="icon-button"
-                    aria-label="Toggle colour theme">
-
+                <button type="button" id="theme-toggle"
+                    class="icon-button" aria-label="Toggle colour theme">
                     <i data-lucide="sun"></i>
-
                 </button>
 
-                <!-- Mobile Navigation -->
-
-                <button
-                    type="button"
-                    id="menu-toggle"
+                <button type="button" id="menu-toggle"
                     class="icon-button menu-toggle"
                     aria-label="Toggle navigation"
-                    aria-controls="nav-links"
-                    aria-expanded="false">
-
+                    aria-controls="nav-links" aria-expanded="false">
                     <i data-lucide="menu"></i>
-
                 </button>
 
             </div>
 
         </nav>
-
     </header>
-
-    <!-- ========================================
-         MAIN CONTENT
-    ========================================= -->
 
     <main id="main">
 
-        <!-- ====================================
-             HOME / HERO SECTION
-        ===================================== -->
+        <!-- Home -->
 
         <section id="home" class="hero">
 
@@ -198,207 +104,140 @@
 
                 <h1>Rakesh <span>Paka</span></h1>
 
-                <h2 id="typing-text">
-                    QA Automation Engineer | SDET
-                </h2>
+                <h2 id="typing-text">QA Automation Engineer | SDET</h2>
 
                 <p>
-                    QA Automation Engineer with 5 years of experience
-                    in developing scalable automation frameworks,
-                    API testing and delivering reliable software
-                    solutions across Banking & Payments applications.
+                    QA Automation Engineer with 5 years of experience in developing
+                    scalable automation frameworks, API testing and delivering reliable
+                    software solutions across Banking &amp; Payments applications.
                 </p>
 
-                <!-- Primary Skills -->
-
                 <div class="tags hero-tags">
-
                     <span>Selenium Java</span>
                     <span>Playwright TypeScript</span>
                     <span>BDD Cucumber</span>
                     <span>REST API</span>
                     <span>CI/CD</span>
-
                 </div>
-
-                <!-- Hero Action Buttons -->
 
                 <div class="hero-buttons">
 
-                    <a
-                        href="assets/Rakesh_Resume.pdf"
-                        class="btn primary"
-                        download>
-
+                    <a href="assets/Rakesh_Resume.pdf" class="btn primary" download>
                         <i data-lucide="download"></i>
                         Download Resume
-
                     </a>
 
                     <a href="#projects" class="btn secondary">
-
                         Explore My Work
                         <i data-lucide="arrow-up-right"></i>
-
                     </a>
 
                 </div>
 
-                <!-- Location -->
-
                 <p class="location">
-
                     <i data-lucide="map-pin"></i>
                     Hyderabad, India
-
                 </p>
 
             </div>
 
-            <!-- Profile Image -->
-
             <div class="hero-image">
 
                 <div class="profile-frame">
-
-                    <img
-                        src="assets/profile.png"
+                    <img src="assets/profile.png"
                         alt="Professional portrait of Rakesh Paka"
                         fetchpriority="high">
-
                 </div>
 
                 <div class="profile-caption">
-
                     <strong>Quality Engineering Analyst</strong>
                     <span>Infosys Limited</span>
-
                 </div>
 
             </div>
 
         </section>
 
-        <!-- ====================================
-             CAREER IMPACT & STATISTICS
-        ===================================== -->
+        <!-- Career Statistics -->
 
-        <section
-            class="stats"
-            id="impact"
-            aria-label="Career impact">
+        <section class="stats" id="impact" aria-label="Career impact">
 
             <div class="stat-card">
-
                 <i data-lucide="briefcase"></i>
-
                 <h2 data-count="5" data-suffix="+">5+</h2>
-
                 <p>Years of Experience</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="code-2"></i>
-
                 <h2 data-count="2" data-suffix="+">2+</h2>
-
                 <p>Years in Playwright</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="zap"></i>
-
                 <h2 data-count="40" data-suffix="%">40%</h2>
-
                 <p>Faster Automation Scripting</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="bug"></i>
-
                 <h2 data-count="45" data-suffix="%">45%</h2>
-
                 <p>Reduction in Defect Resolution Time</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="monitor"></i>
-
                 <h2 data-count="60" data-suffix="%">60%</h2>
-
                 <p>Improved Cross-Browser Compatibility Coverage</p>
-
             </div>
 
             <div class="stat-card">
-
                 <i data-lucide="check-circle"></i>
-
                 <h2 data-count="23" data-suffix="+">23+</h2>
-
                 <p>Major Functional Enhancements Tested</p>
-
             </div>
 
         </section>
 
-        <!-- ====================================
-             ABOUT ME
-        ===================================== -->
+        <!-- About -->
 
         <section id="about" class="section reveal">
 
-            <!-- Liquid Glass Section Label -->
-
             <p class="eyebrow">
-
                 <i data-lucide="user-round" aria-hidden="true"></i>
                 <span>About Me</span>
-
             </p>
 
-            <h2 class="section-title">
-                Quality Engineering &amp; Automation
-            </h2>
+            <h2 class="section-title">Quality Engineering &amp; Automation</h2>
 
             <div class="about-grid">
 
                 <div class="about-copy">
 
                     <p>
-                        I am a Quality Engineering Analyst at Infosys
-                        with 5 years of experience in Manual, Automation,
-                        API and End-to-End Testing across
-                        Banking & Payments applications.
+                        I am a Quality Engineering Analyst at Infosys with 5 years
+                        of experience in Manual, Automation, API and End-to-End
+                        Testing across Banking &amp; Payments applications.
                     </p>
 
                     <p>
                         My expertise includes Selenium WebDriver with Java,
                         Playwright with TypeScript, Cucumber BDD, TestNG,
-                        REST Assured, Postman, SQL and CI/CD integration
-                        using Jenkins.
+                        REST Assured, Postman, SQL and CI/CD integration using Jenkins.
                     </p>
 
                     <p>
-                        I focus on developing scalable and maintainable
-                        automation frameworks, improving regression test
-                        coverage, reducing manual testing effort and
-                        ensuring high-quality software delivery.
+                        I focus on developing scalable and maintainable automation
+                        frameworks, improving regression test coverage, reducing
+                        manual testing effort and ensuring high-quality software delivery.
                     </p>
 
                     <p>
-                        I leverage Generative AI tools such as GitHub
-                        Copilot to accelerate automation script development,
-                        optimise code, generate test data and support
-                        framework migration from Selenium to Playwright.
+                        I leverage Generative AI tools such as GitHub Copilot to
+                        accelerate automation script development, optimise code,
+                        generate test data and support framework migration from
+                        Selenium to Playwright.
                     </p>
 
                 </div>
@@ -408,28 +247,11 @@
                     <h3>What I Bring</h3>
 
                     <ul>
-
-                        <li>
-                            Scalable test automation frameworks
-                        </li>
-
-                        <li>
-                            REST API automation and SQL database validation
-                        </li>
-
-                        <li>
-                            Banking & Payments expertise in ISO 20022,
-                            CoP, SWIFT, NPP and PayTo
-                        </li>
-
-                        <li>
-                            AI-assisted test automation and framework migration
-                        </li>
-
-                        <li>
-                            Agile collaboration and quality ownership
-                        </li>
-
+                        <li>Scalable test automation frameworks</li>
+                        <li>REST API automation and SQL database validation</li>
+                        <li>Banking &amp; Payments expertise in ISO 20022, CoP, SWIFT, NPP and PayTo</li>
+                        <li>AI-assisted test automation and framework migration</li>
+                        <li>Agile collaboration and quality ownership</li>
                     </ul>
 
                 </div>
@@ -438,260 +260,198 @@
 
         </section>
 
-        <!-- ====================================
-             TECHNICAL SKILLS
-        ===================================== -->
+        <!-- Technical Skills -->
 
         <section id="skills" class="section reveal">
 
-            <!-- Liquid Glass Section Label -->
-
             <p class="eyebrow">
-
                 <i data-lucide="code-2" aria-hidden="true"></i>
                 <span>Technical Skills</span>
-
             </p>
 
-            <h2 class="section-title">
-                Technical Expertise
-            </h2>
+            <h2 class="section-title">Technical Expertise</h2>
 
             <p class="section-description">
                 Tools and technologies I use to deliver reliable software.
             </p>
 
-            <!-- Technology Logos -->
-
             <div class="tech-grid">
 
                 <div class="tech-card">
-
-                    <i
-                        class="devicon-selenium-original colored"
-                        aria-hidden="true">
-                    </i>
-
+                    <i class="devicon-selenium-original colored" aria-hidden="true"></i>
                     <span>Selenium</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i
-                        class="devicon-java-plain colored"
-                        aria-hidden="true">
-                    </i>
-
+                    <i class="devicon-java-plain colored" aria-hidden="true"></i>
                     <span>Java</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i
-                        class="devicon-playwright-plain colored"
-                        aria-hidden="true">
-                    </i>
-
+                    <i class="devicon-playwright-plain colored" aria-hidden="true"></i>
                     <span>Playwright</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i
-                        class="devicon-typescript-plain colored"
-                        aria-hidden="true">
-                    </i>
-
+                    <i class="devicon-typescript-plain colored" aria-hidden="true"></i>
                     <span>TypeScript</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i
-                        class="devicon-cucumber-plain colored"
-                        aria-hidden="true">
-                    </i>
-
+                    <i class="devicon-cucumber-plain colored" aria-hidden="true"></i>
                     <span>Cucumber</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i
-                        class="devicon-postman-plain colored"
-                        aria-hidden="true">
-                    </i>
-
+                    <i class="devicon-postman-plain colored" aria-hidden="true"></i>
                     <span>Postman</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i
-                        class="devicon-jenkins-plain colored"
-                        aria-hidden="true">
-                    </i>
-
+                    <i class="devicon-jenkins-plain colored" aria-hidden="true"></i>
                     <span>Jenkins</span>
-
                 </div>
 
                 <div class="tech-card">
-
-                    <i
-                        class="devicon-git-plain colored"
-                        aria-hidden="true">
-                    </i>
-
+                    <i class="devicon-git-plain colored" aria-hidden="true"></i>
                     <span>Git</span>
-
                 </div>
 
             </div>
 
-            <!-- Technical Skill Categories -->
-
             <div class="card-grid">
 
                 <article class="card">
-
                     <i data-lucide="monitor"></i>
-
                     <h3>UI Automation</h3>
-
                     <p>
                         Selenium WebDriver (Java), Playwright (TypeScript),
                         TestNG, JUnit, Cross-Browser Testing and BrowserStack.
                     </p>
-
                 </article>
 
                 <article class="card">
-
                     <i data-lucide="code-2"></i>
-
                     <h3>Programming</h3>
-
                     <p>
-                        Java (Advanced), TypeScript, SQL,
-                        JavaScript, HTML5 and Python (Basics).
+                        Java (Advanced), TypeScript, SQL, JavaScript,
+                        HTML5 and Python (Basics).
                     </p>
-
                 </article>
 
                 <article class="card">
-
                     <i data-lucide="network"></i>
-
-                    <h3>API & Backend</h3>
-
+                    <h3>API &amp; Backend</h3>
                     <p>
                         REST Assured, Postman, REST API Automation,
-                        JSON Schema Validation,
-                        Request and Response Validation and SQL Database Validation.
+                        JSON Schema Validation, Request and Response Validation
+                        and SQL Database Validation.
                     </p>
-
                 </article>
 
                 <article class="card">
-
                     <i data-lucide="layers"></i>
-
                     <h3>Automation Frameworks</h3>
-
                     <p>
-                        BDD Cucumber, Page Object Model (POM),
-                        Page Factory, Data-Driven and Hybrid Frameworks,
-                        Reusable Utilities and Parallel Test Execution.
+                        BDD Cucumber, Page Object Model (POM), Page Factory,
+                        Data-Driven and Hybrid Frameworks, Reusable Utilities
+                        and Parallel Test Execution.
                     </p>
-
                 </article>
 
                 <article class="card">
-
                     <i data-lucide="workflow"></i>
-
-                    <h3>CI/CD & Tools</h3>
-
+                    <h3>CI/CD &amp; Tools</h3>
                     <p>
                         Jenkins, GitHub Actions, Maven, Git, Bitbucket,
                         JIRA, ALM, Confluence and Splunk.
                     </p>
-
                 </article>
 
                 <article class="card">
-
                     <i data-lucide="sparkles"></i>
-
                     <h3>Generative AI</h3>
-
                     <p>
-                        GitHub Copilot, Prompt Engineering,
-                        AI-Assisted Test Script Development, Code Optimisation,
-                        Test Data Generation and Framework Migration.
+                        GitHub Copilot, Prompt Engineering, AI-Assisted Test
+                        Script Development, Code Optimisation, Test Data
+                        Generation and Framework Migration.
                     </p>
-
                 </article>
 
             </div>
 
         </section>
 
-        <!-- ====================================
-             PROFESSIONAL EXPERIENCE
-        ===================================== -->
+        <!-- Professional Experience -->
 
         <section id="experience" class="section reveal">
 
-            <!-- Liquid Glass Section Label -->
-
             <p class="eyebrow">
-
                 <i data-lucide="briefcase" aria-hidden="true"></i>
                 <span>Experience</span>
-
             </p>
 
-            <h2 class="section-title">
-                Professional Experience
-            </h2>
+            <h2 class="section-title">Professional Experience</h2>
 
             <div class="timeline">
 
                 <article class="experience-card">
 
-                    <!-- Company & Designation -->
+                    <!-- New Liquid Glass Infosys Header -->
 
-                    <div class="experience-header">
+                    <div class="company-glass-header">
 
-                        <div>
+                        <div class="company-top">
 
-                            <h3>Infosys Limited</h3>
+                            <div class="company-logo">
+                                <img src="assets/infosys-logo.png"
+                                    alt="Infosys logo"
+                                    width="76" height="76">
+                            </div>
 
-                            <h4>Quality Engineering Analyst</h4>
+                            <div class="company-info">
+                                <h3>Infosys Limited</h3>
+                                <h4>Quality Engineering Analyst</h4>
+                            </div>
+
+                            <p class="company-duration">
+                                <i data-lucide="calendar-days" aria-hidden="true"></i>
+                                Jan 2022 – Present
+                            </p>
 
                         </div>
 
-                        <p class="duration">
-                            January 2022 - Present
-                        </p>
+                        <div class="company-divider"></div>
+
+                        <div class="company-details">
+
+                            <div class="company-detail">
+                                <i data-lucide="building-2" aria-hidden="true"></i>
+                                <div>
+                                    <span>Client</span>
+                                    <strong>Westpac</strong>
+                                </div>
+                            </div>
+
+                            <div class="company-detail">
+                                <i data-lucide="briefcase-business" aria-hidden="true"></i>
+                                <div>
+                                    <span>Portfolio</span>
+                                    <strong>Banking &amp; Payments</strong>
+                                </div>
+                            </div>
+
+                            <div class="company-detail">
+                                <i data-lucide="map-pin" aria-hidden="true"></i>
+                                <div>
+                                    <span>Location</span>
+                                    <strong>Hyderabad, India</strong>
+                                </div>
+                            </div>
+
+                        </div>
 
                     </div>
-
-                    <!-- Client & Domain -->
-
-                    <p class="client">
-                        Client: Westpac |
-                        Banking & Payments Portfolio |
-                        Hyderabad, India
-                    </p>
 
                     <!-- Roles & Responsibilities -->
 
@@ -700,7 +460,7 @@
                         <li>
                             Developed and maintained UI automation scripts using
                             Playwright with TypeScript for functional, regression
-                            and end-to-end testing across Banking & Payments
+                            and end-to-end testing across Banking &amp; Payments
                             applications.
                         </li>
 
@@ -732,15 +492,14 @@
 
                         <li>
                             Validated ISO 20022 messages, SWIFT cross-border payments,
-                            NPP, PayTo, Confirmation of Payee (CoP), POBO
-                            and real-time payment clearing and settlement workflows.
+                            NPP, PayTo, Confirmation of Payee (CoP), POBO and
+                            real-time payment clearing and settlement workflows.
                         </li>
 
                         <li>
                             Managed the end-to-end defect lifecycle using JIRA and HP ALM,
                             collaborating with cross-functional teams to investigate,
-                            prioritise and resolve defects, reducing defect resolution
-                            time by 45%.
+                            prioritise and resolve defects, reducing defect resolution time by 45%.
                         </li>
 
                         <li>
@@ -762,9 +521,10 @@
                         </li>
 
                         <li>
-                            Supported System Integration Testing (SIT) and User Acceptance
-                            Testing (UAT), performed database validation using SQL and
-                            investigated application issues using Splunk and Dynatrace.
+                            Supported System Integration Testing (SIT) and User
+                            Acceptance Testing (UAT), performed database validation
+                            using SQL and investigated application issues using
+                            Splunk and Dynatrace.
                         </li>
 
                     </ul>
@@ -775,69 +535,49 @@
 
         </section>
 
-        <!-- ====================================
-             TECHNICAL HIGHLIGHTS
-        ===================================== -->
+        <!-- Technical Highlights -->
 
         <section id="projects" class="section reveal">
 
-            <!-- Liquid Glass Section Label -->
-
             <p class="eyebrow">
-
                 <i data-lucide="folder-kanban" aria-hidden="true"></i>
                 <span>Highlights</span>
-
             </p>
 
-            <h2 class="section-title">
-                Technical Highlights
-            </h2>
+            <h2 class="section-title">Technical Highlights</h2>
 
             <p class="section-description">
-                Key technical initiatives and achievements showcasing
-                my automation and quality engineering expertise.
+                Key technical initiatives and achievements showcasing my
+                automation and quality engineering expertise.
             </p>
 
             <div class="card-grid project-grid">
 
-                <!-- Project 01: Enterprise Payments -->
-
                 <article class="card project-card">
 
                     <i data-lucide="layers"></i>
+                    <p class="project-type">FRAMEWORK ENGINEERING</p>
 
-                    <p class="project-type">
-                        FRAMEWORK ENGINEERING
-                    </p>
-
-                    <h3>Banking & Payments Test Automation</h3>
+                    <h3>Banking &amp; Payments Test Automation</h3>
 
                     <p>
                         Developed reusable automation frameworks using Selenium Java,
-                        BDD Cucumber and TestNG to automate end-to-end payment
-                        workflows, improve test coverage and reduce manual testing effort.
+                        BDD Cucumber and TestNG to automate end-to-end payment workflows,
+                        improve test coverage and reduce manual testing effort.
                     </p>
 
                     <div class="tags">
-
                         <span>Selenium</span>
                         <span>Java</span>
                         <span>Cucumber</span>
-
                     </div>
 
                 </article>
 
-                <!-- Project 02: Playwright Migration -->
-
                 <article class="card project-card">
 
                     <i data-lucide="repeat"></i>
-
-                    <p class="project-type">
-                        AI-ASSISTED MIGRATION
-                    </p>
+                    <p class="project-type">AI-ASSISTED MIGRATION</p>
 
                     <h3>Selenium to Playwright Migration</h3>
 
@@ -847,29 +587,20 @@
                         scripting efficiency, code maintainability and execution stability.
                     </p>
 
-                    <p class="project-impact">
-                        40% Faster Scripting
-                    </p>
+                    <p class="project-impact">40% Faster Scripting</p>
 
                     <div class="tags">
-
                         <span>Playwright</span>
                         <span>TypeScript</span>
                         <span>GenAI</span>
-
                     </div>
 
                 </article>
 
-                <!-- Project 03: REST API Automation -->
-
                 <article class="card project-card">
 
                     <i data-lucide="network"></i>
-
-                    <p class="project-type">
-                        API & BACKEND TESTING
-                    </p>
+                    <p class="project-type">API &amp; BACKEND TESTING</p>
 
                     <h3>REST API Test Automation</h3>
 
@@ -880,39 +611,30 @@
                     </p>
 
                     <div class="tags">
-
                         <span>REST Assured</span>
                         <span>Postman</span>
                         <span>SQL</span>
-
                     </div>
 
                 </article>
 
-                <!-- Project 04: CI/CD Automation -->
-
                 <article class="card project-card">
 
                     <i data-lucide="workflow"></i>
-
-                    <p class="project-type">
-                        CONTINUOUS TESTING
-                    </p>
+                    <p class="project-type">CONTINUOUS TESTING</p>
 
                     <h3>CI/CD Pipeline Integration</h3>
 
                     <p>
-                        Integrated automated regression test suites with Jenkins
-                        CI/CD pipelines to schedule test execution, generate test
-                        reports and identify defects early in the development cycle.
+                        Integrated automated regression test suites with Jenkins CI/CD
+                        pipelines to schedule test execution, generate test reports and
+                        identify defects early in the development cycle.
                     </p>
 
                     <div class="tags">
-
                         <span>Jenkins</span>
                         <span>Git</span>
                         <span>Maven</span>
-
                     </div>
 
                 </article>
@@ -921,24 +643,16 @@
 
         </section>
 
-        <!-- ====================================
-             BANKING & PAYMENTS DOMAIN
-        ===================================== -->
+        <!-- Domain Expertise -->
 
         <section id="domain" class="section reveal">
 
-            <!-- Liquid Glass Section Label -->
-
             <p class="eyebrow">
-
                 <i data-lucide="landmark" aria-hidden="true"></i>
                 <span>Domain</span>
-
             </p>
 
-            <h2 class="section-title">
-                Banking & Payments Domain Expertise
-            </h2>
+            <h2 class="section-title">Banking &amp; Payments Domain Expertise</h2>
 
             <p class="section-description">
                 Experienced in testing end-to-end banking and payment workflows,
@@ -946,10 +660,7 @@
                 and reconciliation.
             </p>
 
-            <!-- Payments Domain Tags -->
-
             <div class="tags domain-tags">
-
                 <span>ISO 20022</span>
                 <span>SWIFT Messaging</span>
                 <span>New Payments Platform (NPP)</span>
@@ -959,73 +670,50 @@
                 <span>Cross-Border Payments</span>
                 <span>PayTo Biller</span>
                 <span>Real-Time Payments</span>
-                <span>Payment Clearing & Settlement</span>
+                <span>Payment Clearing &amp; Settlement</span>
                 <span>Payment Reconciliation</span>
                 <span>Finacle</span>
-
             </div>
-
-            <!-- End-to-End Payment Workflow -->
 
             <div class="card workflow-card">
 
                 <h3>End-to-End Payment Testing</h3>
 
                 <p>
-                    End-to-end payment workflow showing key stages
-                    and quality assurance validation at each stage.
+                    End-to-end payment workflow showing key stages and quality
+                    assurance validation at each stage.
                 </p>
 
                 <ol class="payment-flow">
 
                     <li>
-
                         <i data-lucide="credit-card"></i>
-
                         <strong>Payment Initiation</strong>
-
-                        <span>UI & Payment Input Validation</span>
-
+                        <span>UI &amp; Payment Input Validation</span>
                     </li>
 
                     <li>
-
                         <i data-lucide="network"></i>
-
                         <strong>API Processing</strong>
-
-                        <span>Request & Response Validation</span>
-
+                        <span>Request &amp; Response Validation</span>
                     </li>
 
                     <li>
-
                         <i data-lucide="server"></i>
-
                         <strong>Payment Hub</strong>
-
-                        <span>Business Rules & ISO 20022 Message Validation</span>
-
+                        <span>Business Rules &amp; ISO 20022 Message Validation</span>
                     </li>
 
                     <li>
-
                         <i data-lucide="arrow-left-right"></i>
-
-                        <strong>Clearing & Settlement</strong>
-
-                        <span>Payment Status & Transaction Validation</span>
-
+                        <strong>Clearing &amp; Settlement</strong>
+                        <span>Payment Status &amp; Transaction Validation</span>
                     </li>
 
                     <li>
-
                         <i data-lucide="database"></i>
-
                         <strong>Reconciliation</strong>
-
-                        <span>Database & End-to-End Validation</span>
-
+                        <span>Database &amp; End-to-End Validation</span>
                     </li>
 
                 </ol>
@@ -1034,109 +722,70 @@
 
         </section>
 
-        <!-- ====================================
-             AWARDS & RECOGNITION
-        ===================================== -->
+        <!-- Awards -->
 
         <section id="awards" class="section reveal">
 
-            <!-- Liquid Glass Section Label -->
-
             <p class="eyebrow">
-
                 <i data-lucide="trophy" aria-hidden="true"></i>
                 <span>Recognition</span>
-
             </p>
 
-            <h2 class="section-title">
-                Awards & Recognition
-            </h2>
+            <h2 class="section-title">Awards &amp; Recognition</h2>
 
             <p class="section-description">
-                Recognised by Infosys and Westpac for outstanding
-                contributions to quality engineering, payments testing
-                and project delivery.
+                Recognised by Infosys and Westpac for outstanding contributions
+                to quality engineering, payments testing and project delivery.
             </p>
 
             <div class="card-grid awards-grid">
 
-                <!-- Award 01: Westpac GEM -->
-
                 <article class="card award-card">
-
                     <i data-lucide="trophy"></i>
-
                     <h3>Leading Change GEM Award</h3>
-
                     <p class="award-company">Westpac</p>
-
                     <p>
-                        Recognised by Westpac for outstanding contributions
-                        to NPP, P2B, CoP and PayTo testing, ensuring quality and
+                        Recognised by Westpac for outstanding contributions to
+                        NPP, P2B, CoP and PayTo testing, ensuring quality and
                         successful delivery of payment system enhancements.
                     </p>
-
                 </article>
 
-                <!-- Award 02: Rising Star -->
-
                 <article class="card award-card">
-
                     <i data-lucide="star"></i>
-
                     <h3>Rising Star Award</h3>
-
                     <p class="award-company">Infosys Limited</p>
-
                     <p>
                         Recognised for consistent performance, contributions
                         to quality engineering and commitment to delivering
                         high-quality software solutions.
                     </p>
-
                 </article>
 
-                <!-- Award 03: Insta Award -->
-
                 <article class="card award-card">
-
                     <i data-lucide="award"></i>
-
                     <h3>Insta Award</h3>
-
                     <p class="award-company">Infosys Limited</p>
-
                     <p>
-                        Recognised for outstanding performance,
-                        commitment to quality and valuable
-                        contributions to successful project delivery.
+                        Recognised for outstanding performance, commitment to
+                        quality and valuable contributions to successful project delivery.
                     </p>
-
                 </article>
 
             </div>
 
         </section>
 
-        <!-- ====================================
-             EDUCATION
-        ===================================== -->
+        <!-- Education -->
 
         <section id="education" class="section reveal">
 
-            <!-- Liquid Glass Section Label -->
-
             <p class="eyebrow">
-
                 <i data-lucide="graduation-cap" aria-hidden="true"></i>
                 <span>Education</span>
-
             </p>
 
-            <h2 class="section-title">
-                Academic Background
-            </h2>
+            <h2 class="section-title">Academic Background</h2>
 
             <article class="card education-card">
 
@@ -1144,10 +793,7 @@
 
                 <h3>Bachelor of Technology (B.Tech)</h3>
 
-                <p>
-                    Gokaraju Rangaraju Institute of
-                    Engineering & Technology (GRIET)
-                </p>
+                <p>Gokaraju Rangaraju Institute of Engineering &amp; Technology (GRIET)</p>
 
                 <p>Affiliated to JNTUH, Hyderabad</p>
 
@@ -1157,167 +803,79 @@
 
         </section>
 
-        <!-- ====================================
-             CONTACT
-        ===================================== -->
+        <!-- Contact -->
 
         <section id="contact" class="section reveal">
 
-            <!-- Liquid Glass Section Label -->
-
             <p class="eyebrow">
-
                 <i data-lucide="mail" aria-hidden="true"></i>
                 <span>Contact</span>
-
             </p>
 
-            <h2 class="section-title">
-                Let's Connect
-            </h2>
+            <h2 class="section-title">Let's Connect</h2>
 
             <div class="contact-grid">
 
-                <!-- Email -->
-
-                <a
-                    href="mailto:rakeshpaka33@gmail.com"
-                    class="contact-card">
-
+                <a href="mailto:rakeshpaka33@gmail.com" class="contact-card">
                     <div class="contact-card-header">
-
                         <i data-lucide="mail"></i>
-
                         <span>Email</span>
-
-                        <i
-                            data-lucide="arrow-up-right"
-                            class="contact-arrow">
-                        </i>
-
+                        <i data-lucide="arrow-up-right" class="contact-arrow"></i>
                     </div>
-
                     <strong>rakeshpaka33@gmail.com</strong>
-
                 </a>
 
-                <!-- Mobile -->
-
-                <a
-                    href="tel:+919100476505"
-                    class="contact-card">
-
+                <a href="tel:+919100476505" class="contact-card">
                     <div class="contact-card-header">
-
                         <i data-lucide="phone"></i>
-
                         <span>Mobile</span>
-
-                        <i
-                            data-lucide="arrow-up-right"
-                            class="contact-arrow">
-                        </i>
-
+                        <i data-lucide="arrow-up-right" class="contact-arrow"></i>
                     </div>
-
                     <strong>+91 9100476505</strong>
-
                 </a>
 
-                <!-- LinkedIn -->
-
-                <a
-                    href="https://www.linkedin.com/in/rakeshpaka/"
-                    class="contact-card"
-                    target="_blank"
-                    rel="noopener noreferrer">
-
+                <a href="https://www.linkedin.com/in/rakeshpaka/"
+                    class="contact-card" target="_blank" rel="noopener noreferrer">
                     <div class="contact-card-header">
-
                         <i data-lucide="linkedin"></i>
-
                         <span>LinkedIn</span>
-
-                        <i
-                            data-lucide="arrow-up-right"
-                            class="contact-arrow">
-                        </i>
-
+                        <i data-lucide="arrow-up-right" class="contact-arrow"></i>
                     </div>
-
                     <strong>Rakesh Paka</strong>
-
                 </a>
 
-                <!-- Resume Download -->
-
-                <a
-                    href="assets/Rakesh_Resume.pdf"
-                    class="contact-card"
-                    download>
-
+                <a href="assets/Rakesh_Resume.pdf" class="contact-card" download>
                     <div class="contact-card-header">
-
                         <i data-lucide="download"></i>
-
                         <span>Resume</span>
-
-                        <i
-                            data-lucide="arrow-up-right"
-                            class="contact-arrow">
-                        </i>
-
+                        <i data-lucide="arrow-up-right" class="contact-arrow"></i>
                     </div>
-
                     <strong>Download Resume</strong>
-
                 </a>
 
             </div>
 
-            <!-- Preferred Locations -->
-
             <p class="contact-location">
-
                 <i data-lucide="map-pin"></i>
-
                 Hyderabad | Bengaluru
-
             </p>
 
         </section>
 
     </main>
 
-    <!-- ========================================
-         LIQUID GLASS FOOTER
-    ========================================= -->
+    <!-- Liquid Glass Footer -->
 
     <footer class="glass-footer">
 
-        <p>
-            &copy; <span id="year">2026</span>
-            Rakesh Paka. All Rights Reserved.
-        </p>
+        <p>&copy; <span id="year">2026</span> Rakesh Paka. All Rights Reserved.</p>
 
-        <p>
-            Committed to quality engineering and continuous improvement.
-        </p>
+        <p>Committed to quality engineering and continuous improvement.</p>
 
     </footer>
 
-    <!-- ========================================
-         BACK TO TOP
-    ========================================= -->
-
-    <a
-        href="#home"
-        id="back-to-top"
-        class="back-to-top"
-        aria-label="Back to top">
-
+    <a href="#home" id="back-to-top" class="back-to-top" aria-label="Back to top">
         <i data-lucide="arrow-up"></i>
-
     </a>
 
 </body>
