@@ -4,9 +4,7 @@
    APPLE-INSPIRED LIQUID GLASS UI
 ================================================== */
 
-/* ==================================================
-   01. DARK THEME VARIABLES
-================================================== */
+/* 01. DARK THEME VARIABLES */
 
 :root {
     color-scheme: dark;
@@ -27,16 +25,10 @@
     --success: #22c55e;
     --gold: #fbbf24;
 
-    --gradient: linear-gradient(
-        135deg,
-        #38bdf8,
-        #22d3ee
-    );
+    --gradient: linear-gradient(135deg, #38bdf8, #22d3ee);
 
     --shadow: 0 15px 40px rgba(0, 0, 0, 0.20);
     --glow: 0 0 30px rgba(var(--accent-rgb), 0.12);
-
-    /* Liquid Glass */
 
     --glass-height: 48px;
     --glass-background: rgba(148, 184, 220, 0.08);
@@ -62,9 +54,8 @@
     --max-width: 1320px;
 }
 
-/* ==================================================
-   02. LIGHT THEME VARIABLES
-================================================== */
+
+/* 02. LIGHT THEME VARIABLES */
 
 body.light-mode,
 body.light-theme,
@@ -87,11 +78,7 @@ body.light-theme,
     --success: #15803d;
     --gold: #a16207;
 
-    --gradient: linear-gradient(
-        135deg,
-        #0369a1,
-        #0e7490
-    );
+    --gradient: linear-gradient(135deg, #0369a1, #0e7490);
 
     --shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
     --glow: 0 0 30px rgba(3, 105, 161, 0.10);
@@ -113,9 +100,8 @@ body.light-theme,
     );
 }
 
-/* ==================================================
-   03. GLOBAL RESET & TYPOGRAPHY
-================================================== */
+
+/* 03. GLOBAL RESET & TYPOGRAPHY */
 
 *,
 *::before,
@@ -132,7 +118,6 @@ html {
 
 body {
     min-height: 100vh;
-
     font-family: 'Inter', 'Segoe UI', sans-serif;
     line-height: 1.75;
 
@@ -194,16 +179,14 @@ svg {
     color: var(--background);
 }
 
-/* ==================================================
-   04. ACCESSIBILITY
-================================================== */
+
+/* 04. ACCESSIBILITY */
 
 .skip-link {
     position: fixed;
     top: -100px;
     left: 20px;
     z-index: 9999;
-
     padding: 12px 20px;
     background: var(--accent);
     color: var(--background);
@@ -221,9 +204,8 @@ button:focus-visible {
     outline-offset: 5px;
 }
 
-/* ==================================================
-   05. SCROLL PROGRESS INDICATOR
-================================================== */
+
+/* 05. SCROLL PROGRESS INDICATOR */
 
 .scroll-progress {
     position: fixed;
@@ -237,9 +219,8 @@ button:focus-visible {
     pointer-events: none;
 }
 
-/* ==================================================
-   06. SHARED LIQUID GLASS COMPONENTS
-================================================== */
+
+/* 06. SHARED LIQUID GLASS COMPONENTS */
 
 .logo,
 .icon-button,
@@ -276,9 +257,8 @@ button:focus-visible {
     -webkit-backdrop-filter: blur(24px) saturate(160%);
 }
 
-/* ==================================================
-   07. HEADER & NAVIGATION
-================================================== */
+
+/* 07. HEADER & NAVIGATION */
 
 header {
     position: sticky;
@@ -305,10 +285,8 @@ header {
     gap: 16px;
 }
 
-/* ==================================================
-   08. R.P LIQUID GLASS LOGO
-   HOME + REFRESH
-================================================== */
+
+/* 08. R.P LIQUID GLASS LOGO */
 
 .navbar .logo {
     position: relative;
@@ -322,7 +300,6 @@ header {
     justify-content: center;
 
     flex-shrink: 0;
-
     padding: 0;
     overflow: hidden;
 
@@ -353,10 +330,8 @@ header {
 
 .logo::before {
     content: '';
-
     position: absolute;
     inset: 0;
-
     border-radius: inherit;
 
     background: radial-gradient(
@@ -386,9 +361,8 @@ header {
         0 0 15px rgba(var(--accent-rgb), 0.12);
 }
 
-/* ==================================================
-   09. LIQUID GLASS NAVIGATION CAPSULE
-================================================== */
+
+/* 09. LIQUID GLASS NAVIGATION CAPSULE */
 
 .nav-links {
     position: relative;
@@ -396,6 +370,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
+
     flex-direction: row;
     flex-wrap: nowrap;
 
@@ -405,7 +380,6 @@ header {
 
     list-style: none;
     border-radius: 50px;
-
     isolation: isolate;
 }
 
@@ -453,6 +427,7 @@ header {
 /* Sliding Liquid Glass Indicator */
 
 @media (min-width: 901px) {
+
     .nav-links.glass-ready::before {
         content: '';
 
@@ -494,9 +469,8 @@ header {
     }
 }
 
-/* ==================================================
-   10. THEME TOGGLE & MOBILE MENU
-================================================== */
+
+/* 10. THEME TOGGLE & MOBILE MENU */
 
 .nav-actions {
     display: flex;
@@ -515,6 +489,7 @@ header {
 
     flex-shrink: 0;
     padding: 0;
+
     border-radius: 50%;
     color: var(--text);
 
@@ -530,13 +505,11 @@ header {
 .icon-button svg {
     width: 22px;
     height: 22px;
-
     transition: transform var(--spring);
 }
 
 .navbar .icon-button:hover {
     transform: scale(1.07);
-
     color: var(--accent);
 
     box-shadow:
@@ -553,12 +526,12 @@ header {
     display: none;
 }
 
-/* ==================================================
-   11. HERO SECTION
-================================================== */
+
+/* 11. HERO SECTION */
 
 .hero {
     position: relative;
+
     max-width: var(--max-width);
     min-height: 75vh;
 
@@ -598,15 +571,14 @@ header {
 .status-dot {
     width: 8px;
     height: 8px;
-
     flex-shrink: 0;
     border-radius: 50%;
     background: var(--success);
-
     animation: status-pulse 2s infinite;
 }
 
 @keyframes status-pulse {
+
     0%,
     100% {
         box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.4);
@@ -622,7 +594,6 @@ header {
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 5px;
-
     margin-bottom: 10px;
 }
 
@@ -631,16 +602,13 @@ header {
     font-weight: 700;
     line-height: 1.08;
     letter-spacing: -4px;
-
     margin-bottom: 18px;
 }
 
 .hero h1 span {
     color: var(--accent);
-
     background: var(--gradient);
     background-clip: text;
-
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -650,15 +618,12 @@ header {
     color: var(--accent-secondary);
     font-size: clamp(20px, 2.5vw, 30px);
     font-weight: 600;
-
     margin-bottom: 22px;
 }
 
 .hero-content > p:not(.subtitle):not(.availability):not(.location) {
     max-width: 620px;
-
     color: var(--muted);
-
     font-size: 17px;
     line-height: 1.85;
 }
@@ -669,7 +634,6 @@ header {
     content: '|';
     margin-left: 4px;
     color: var(--accent);
-
     animation: cursor-blink 0.8s infinite;
 }
 
@@ -679,9 +643,8 @@ header {
     }
 }
 
-/* ==================================================
-   12. PROFILE PHOTO
-================================================== */
+
+/* 12. PROFILE PHOTO */
 
 .hero-image {
     display: flex;
@@ -700,6 +663,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: center;
+
     padding: 9px;
 
     background:
@@ -721,7 +685,6 @@ header {
 
 .profile-frame::before {
     content: '';
-
     position: absolute;
     inset: -13px;
 
@@ -729,7 +692,6 @@ header {
     border-radius: 50%;
 
     animation: rotate-ring 45s linear infinite;
-
     pointer-events: none;
 }
 
@@ -773,7 +735,6 @@ header {
 
 .profile-caption strong {
     display: block;
-
     color: var(--text);
     font-size: 15px;
 }
@@ -781,21 +742,18 @@ header {
 .profile-caption span {
     display: block;
     margin-top: 3px;
-
     color: var(--accent);
     font-size: 13px;
 }
 
-/* ==================================================
-   13. LIQUID GLASS BUTTONS
-================================================== */
+
+/* 13. LIQUID GLASS BUTTONS */
 
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     gap: 14px;
-
     margin-top: 28px;
 }
 
@@ -809,6 +767,7 @@ header {
 
     min-height: 48px;
     padding: 13px 23px;
+
     overflow: hidden;
 
     border: 1px solid transparent;
@@ -859,6 +818,7 @@ body.light-theme .btn.primary,
 
     color: var(--accent);
     border-color: var(--glass-border);
+
     box-shadow: var(--glass-shadow);
 }
 
@@ -872,17 +832,14 @@ body.light-theme .btn.primary,
     transform: scale(0.95);
 }
 
-/* ==================================================
-   14. LOCATION
-================================================== */
+
+/* 14. LOCATION */
 
 .location {
     display: flex;
     align-items: center;
     gap: 7px;
-
     margin-top: 20px;
-
     color: var(--muted);
     font-size: 13px;
 }
@@ -893,9 +850,8 @@ body.light-theme .btn.primary,
     color: var(--accent);
 }
 
-/* ==================================================
-   15. TECHNOLOGY TAGS
-================================================== */
+
+/* 15. TECHNOLOGY TAGS */
 
 .tags {
     display: flex;
@@ -906,6 +862,7 @@ body.light-theme .btn.primary,
 .tags span {
     display: inline-flex;
     align-items: center;
+
     padding: 7px 13px;
 
     background:
@@ -916,6 +873,7 @@ body.light-theme .btn.primary,
     border-radius: 50px;
 
     color: var(--accent);
+
     font-size: 12px;
     font-weight: 600;
 
@@ -935,13 +893,11 @@ body.light-theme .btn.primary,
     margin-top: 23px;
 }
 
-/* ==================================================
-   16. CAREER IMPACT DASHBOARD
-================================================== */
+
+/* 16. CAREER IMPACT DASHBOARD */
 
 .stats {
     max-width: var(--max-width);
-
     margin: 0 auto;
     padding: 10px 6% 35px;
 
@@ -964,42 +920,24 @@ body.light-theme .btn.primary,
         box-shadow var(--transition);
 }
 
-.stat-card::before {
-    content: '';
-
-    position: absolute;
-    top: 0;
-    left: 15%;
-
-    width: 70%;
-    height: 1px;
-
-    background: var(--gradient);
-    opacity: 0.65;
-}
-
 .stat-card > svg {
-    width: 23px;
-    height: 23px;
+    width: 25px;
+    height: 25px;
+    margin-bottom: 12px;
     color: var(--accent);
-    margin-bottom: 10px;
 }
 
 .stat-card h2 {
     color: var(--accent);
-
-    font-size: clamp(30px, 3.5vw, 42px);
+    font-size: 40px;
     font-weight: 700;
-    font-variant-numeric: tabular-nums;
-    line-height: 1.2;
+    margin-bottom: 8px;
 }
 
 .stat-card p {
-    margin-top: 10px;
-
     color: var(--muted);
     font-size: 12px;
-    line-height: 1.5;
+    line-height: 1.6;
 }
 
 .stat-card:hover {
@@ -1008,42 +946,93 @@ body.light-theme .btn.primary,
     box-shadow: var(--glow);
 }
 
+
 /* ==================================================
-   17. GENERAL SECTIONS
+   17. SECTION HEADINGS
+   DESIGN 2 - LIQUID GLASS CAPSULES
 ================================================== */
 
 .section {
     max-width: var(--max-width);
-    margin: auto;
-    padding: 65px 6%;
+    margin: 0 auto;
+    padding: 70px 6%;
 }
 
+/* NEW LIQUID GLASS SECTION LABEL */
+
 .eyebrow {
-    margin-bottom: 12px;
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    width: fit-content;
+    margin-bottom: 16px;
+    padding: 8px 16px;
+
+    background:
+        var(--glass-gradient),
+        rgba(var(--accent-rgb), 0.06);
+
+    border: 1px solid rgba(var(--accent-rgb), 0.25);
+    border-radius: 50px;
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    box-shadow: var(--glass-shadow);
 
     color: var(--accent);
     font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 3px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    line-height: 1.5;
+
+    transition:
+        background var(--transition),
+        border-color var(--transition),
+        box-shadow var(--transition);
 }
+
+.eyebrow svg {
+    width: 15px;
+    height: 15px;
+    stroke-width: 1.8;
+    flex-shrink: 0;
+}
+
+.eyebrow span {
+    white-space: nowrap;
+}
+
+.eyebrow:hover {
+    background: var(--glass-active);
+    border-color: var(--accent);
+    box-shadow: var(--glow);
+}
+
+/* Main Section Heading */
 
 .section-title {
     position: relative;
 
-    margin-bottom: 28px;
-    padding-bottom: 18px;
+    margin-bottom: 30px;
+    padding-bottom: 16px;
 
-    font-size: clamp(29px, 4vw, 42px);
+    color: var(--text);
+    font-size: clamp(28px, 4vw, 42px);
     font-weight: 700;
-    letter-spacing: -1.2px;
+    letter-spacing: -1px;
 }
 
 .section-title::after {
     content: '';
 
     position: absolute;
-    bottom: 0;
     left: 0;
+    bottom: 0;
 
     width: 55px;
     height: 3px;
@@ -1053,34 +1042,26 @@ body.light-theme .btn.primary,
 }
 
 .section-description {
-    max-width: 750px;
+    max-width: 800px;
     margin-bottom: 30px;
-
     color: var(--muted);
     font-size: 15px;
 }
 
-.section > p:not(.eyebrow) {
-    color: var(--muted);
-}
 
-/* ==================================================
-   18. ABOUT SECTION
-================================================== */
+/* 18. ABOUT ME */
 
 .about-grid {
     display: grid;
     grid-template-columns: 1.4fr 1fr;
     align-items: start;
-    gap: 35px;
+    gap: 30px;
 }
 
 .about-copy p {
-    margin-bottom: 17px;
-
+    margin-bottom: 18px;
     color: var(--muted);
-
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.85;
 }
 
@@ -1088,49 +1069,51 @@ body.light-theme .btn.primary,
     margin-bottom: 0;
 }
 
+.about-focus h3 {
+    margin-bottom: 20px;
+}
+
 .about-focus ul {
     list-style: none;
-    margin-top: 15px;
 }
 
 .about-focus li {
     position: relative;
-
-    padding-left: 24px;
-    margin-bottom: 15px;
-
+    padding-left: 20px;
+    margin-bottom: 14px;
     color: var(--muted);
     font-size: 14px;
+}
+
+.about-focus li::before {
+    content: '';
+
+    position: absolute;
+    left: 0;
+    top: 10px;
+
+    width: 6px;
+    height: 6px;
+
+    background: var(--accent);
+    border-radius: 50%;
 }
 
 .about-focus li:last-child {
     margin-bottom: 0;
 }
 
-.about-focus li::before {
-    content: '\2713';
 
-    position: absolute;
-    left: 0;
-
-    color: var(--accent);
-    font-weight: 700;
-}
-
-/* ==================================================
-   19. PREMIUM LIQUID GLASS CARDS
-================================================== */
+/* 19. SHARED CARDS */
 
 .card-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    gap: 20px;
 }
 
 .card {
     position: relative;
-    min-width: 0;
-
     padding: 28px;
     border-radius: var(--radius);
 
@@ -1140,27 +1123,15 @@ body.light-theme .btn.primary,
         box-shadow var(--transition);
 }
 
-.card:hover {
-    transform: translateY(-5px);
-
-    border-color: rgba(var(--accent-rgb), 0.55);
-
-    box-shadow:
-        inset 0 1px 3px var(--glass-reflection),
-        var(--glow);
-}
-
 .card > svg {
     width: 30px;
     height: 30px;
-
-    color: var(--accent);
     margin-bottom: 18px;
+    color: var(--accent);
 }
 
 .card h3 {
     margin-bottom: 12px;
-
     color: var(--text);
     font-size: 20px;
     font-weight: 600;
@@ -1172,15 +1143,19 @@ body.light-theme .btn.primary,
     line-height: 1.8;
 }
 
-/* ==================================================
-   20. TECHNOLOGY LOGO GRID
-================================================== */
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+    box-shadow: var(--glow);
+}
+
+
+/* 20. TECHNOLOGY LOGO GRID */
 
 .tech-grid {
     display: grid;
     grid-template-columns: repeat(8, minmax(0, 1fr));
     gap: 14px;
-
     margin-bottom: 35px;
 }
 
@@ -1205,13 +1180,11 @@ body.light-theme .btn.primary,
 .tech-card i {
     font-size: 42px;
     line-height: 1;
-
     transition: transform var(--spring);
 }
 
 .tech-card span {
     color: var(--muted);
-
     font-size: 12px;
     font-weight: 600;
     text-align: center;
@@ -1219,7 +1192,6 @@ body.light-theme .btn.primary,
 
 .tech-card:hover {
     transform: translateY(-5px);
-
     border-color: var(--accent);
     box-shadow: var(--glow);
 }
@@ -1232,9 +1204,8 @@ body.light-theme .btn.primary,
     color: var(--accent);
 }
 
-/* ==================================================
-   21. PROFESSIONAL EXPERIENCE
-================================================== */
+
+/* 21. PROFESSIONAL EXPERIENCE */
 
 .timeline {
     position: relative;
@@ -1257,7 +1228,6 @@ body.light-theme .btn.primary,
 
 .experience-card {
     position: relative;
-
     padding: 35px;
     border-radius: var(--radius);
 }
@@ -1286,13 +1256,11 @@ body.light-theme .btn.primary,
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 15px;
-
     margin-bottom: 20px;
 }
 
 .experience-card h3 {
     margin-bottom: 6px;
-
     color: var(--accent);
     font-size: 28px;
     font-weight: 700;
@@ -1318,9 +1286,7 @@ body.light-theme .btn.primary,
 
 .client {
     padding-bottom: 20px;
-
     border-bottom: 1px solid var(--glass-border);
-
     color: var(--muted);
     font-size: 14px;
 }
@@ -1332,10 +1298,8 @@ body.light-theme .btn.primary,
 
 .experience-card li {
     position: relative;
-
     padding-left: 22px;
     margin-bottom: 14px;
-
     color: var(--muted);
     font-size: 14px;
     line-height: 1.85;
@@ -1359,9 +1323,8 @@ body.light-theme .btn.primary,
     border-radius: 50%;
 }
 
-/* ==================================================
-   22. PROJECT SHOWCASE
-================================================== */
+
+/* 22. PROJECT SHOWCASE */
 
 .project-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1371,7 +1334,6 @@ body.light-theme .btn.primary,
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-
     min-height: 260px;
 }
 
@@ -1382,7 +1344,6 @@ body.light-theme .btn.primary,
 
 .project-card .project-type {
     margin-bottom: 9px;
-
     color: var(--accent);
     font-size: 10px;
     font-weight: 700;
@@ -1400,15 +1361,13 @@ body.light-theme .btn.primary,
 
 .project-card .project-impact {
     margin-top: 15px;
-
     color: var(--success);
     font-size: 13px;
     font-weight: 700;
 }
 
-/* ==================================================
-   23. BANKING & PAYMENTS
-================================================== */
+
+/* 23. BANKING & PAYMENTS */
 
 .domain-tags {
     margin-bottom: 35px;
@@ -1432,7 +1391,6 @@ body.light-theme .btn.primary,
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 22px;
-
     margin-top: 30px;
     list-style: none;
 }
@@ -1448,8 +1406,8 @@ body.light-theme .btn.primary,
 
     min-height: 160px;
     padding: 22px 12px;
-    border-radius: 18px;
 
+    border-radius: 18px;
     text-align: center;
 
     transition:
@@ -1474,7 +1432,6 @@ body.light-theme .btn.primary,
 .payment-flow li > svg {
     width: 27px;
     height: 27px;
-
     color: var(--accent);
 }
 
@@ -1496,9 +1453,8 @@ body.light-theme .btn.primary,
     box-shadow: var(--glow);
 }
 
-/* ==================================================
-   24. AWARDS & RECOGNITION
-================================================== */
+
+/* 24. AWARDS & RECOGNITION */
 
 .awards-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -1506,9 +1462,7 @@ body.light-theme .btn.primary,
 
 .award-card {
     padding: 30px 25px;
-
     border-top: 2px solid var(--gold);
-
     text-align: center;
 }
 
@@ -1516,8 +1470,8 @@ body.light-theme .btn.primary,
     width: 42px;
     height: 42px;
     margin-bottom: 20px;
-
     color: var(--gold);
+
     filter: drop-shadow(
         0 0 12px rgba(251, 191, 36, 0.20)
     );
@@ -1529,7 +1483,6 @@ body.light-theme .btn.primary,
 
 .award-card .award-company {
     margin-bottom: 12px;
-
     color: var(--accent);
     font-size: 13px;
     font-weight: 600;
@@ -1537,14 +1490,11 @@ body.light-theme .btn.primary,
 
 .award-card:hover {
     border-color: var(--gold);
-
-    box-shadow:
-        0 0 30px rgba(251, 191, 36, 0.08);
+    box-shadow: 0 0 30px rgba(251, 191, 36, 0.08);
 }
 
-/* ==================================================
-   25. EDUCATION
-================================================== */
+
+/* 25. EDUCATION */
 
 .education-card {
     max-width: 100%;
@@ -1564,14 +1514,12 @@ body.light-theme .btn.primary,
     margin-top: 5px;
 }
 
-/* ==================================================
-   26. COMPACT CONTACT SECTION
-================================================== */
+
+/* 26. COMPACT CONTACT SECTION */
 
 #contact {
     padding-top: 30px;
     padding-bottom: 30px;
-
     margin-bottom: 10px;
     text-align: center;
 }
@@ -1588,11 +1536,8 @@ body.light-theme .btn.primary,
 #contact .section-title::after {
     left: 50%;
     width: 40px;
-
     transform: translateX(-50%);
 }
-
-/* Contact Availability */
 
 #contact .contact-availability {
     display: flex;
@@ -1616,7 +1561,6 @@ body.light-theme .btn.primary,
 
 .contact-grid {
     display: grid;
-
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-auto-rows: 1fr;
     gap: 10px;
@@ -1639,8 +1583,8 @@ body.light-theme .btn.primary,
     min-height: 75px;
 
     padding: 12px 16px;
-    border-radius: 16px;
 
+    border-radius: 16px;
     text-align: left;
 
     transition:
@@ -1659,7 +1603,6 @@ body.light-theme .btn.primary,
 .contact-card-header > svg {
     width: 18px;
     height: 18px;
-
     color: var(--accent);
 }
 
@@ -1673,15 +1616,12 @@ body.light-theme .btn.primary,
     width: 14px;
     height: 14px;
     margin-left: auto;
-
     color: var(--accent);
-
     transition: transform var(--transition);
 }
 
 .contact-card strong {
     display: block;
-
     color: var(--text);
     font-size: 14px;
     font-weight: 600;
@@ -1694,7 +1634,6 @@ body.light-theme .btn.primary,
 
 .contact-card:hover {
     transform: translateY(-3px);
-
     border-color: var(--accent);
     box-shadow: var(--glow);
 }
@@ -1728,12 +1667,12 @@ body.light-theme .btn.primary,
 .contact-location svg {
     width: 16px;
     height: 16px;
-
     color: var(--accent);
 }
 
+
 /* ==================================================
-   27. TRANSPARENT LIQUID GLASS FOOTER
+   27. LIQUID GLASS FOOTER
 ================================================== */
 
 .glass-footer {
@@ -1766,31 +1705,31 @@ body.light-theme .btn.primary,
     font-size: 12px;
 }
 
-/* ==================================================
-   28. LIQUID GLASS BACK-TO-TOP BUTTON
-================================================== */
+
+/* 28. LIQUID GLASS BACK-TO-TOP BUTTON */
 
 .back-to-top {
     position: fixed;
     right: 25px;
     bottom: 25px;
 
-    z-index: 900;
+    width: 48px;
+    height: 48px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    width: 46px;
-    height: 46px;
+    border-radius: 50%;
 
     color: var(--accent);
-    border-radius: 50%;
 
     opacity: 0;
     visibility: hidden;
 
     transform: translateY(15px) scale(0.9);
+
+    z-index: 999;
 
     transition:
         opacity var(--transition),
@@ -1800,10 +1739,10 @@ body.light-theme .btn.primary,
 }
 
 .back-to-top.visible,
+.back-to-top.active,
 .back-to-top.show {
     opacity: 1;
     visibility: visible;
-
     transform: translateY(0) scale(1);
 }
 
@@ -1821,9 +1760,8 @@ body.light-theme .btn.primary,
     height: 20px;
 }
 
-/* ==================================================
-   29. SMOOTH SCROLL REVEAL ANIMATIONS
-================================================== */
+
+/* 29. SMOOTH SCROLL REVEAL ANIMATIONS */
 
 .reveal {
     opacity: 1;
@@ -1846,9 +1784,8 @@ body.light-theme .btn.primary,
     transform: translateY(0) scale(1);
 }
 
-/* ==================================================
-   30. CUSTOM SCROLLBAR
-================================================== */
+
+/* 30. CUSTOM SCROLLBAR */
 
 * {
     scrollbar-width: thin;
@@ -1872,6 +1809,7 @@ body.light-theme .btn.primary,
     background: var(--accent);
 }
 
+
 /* ==================================================
    31. RESPONSIVE DESIGN
 ================================================== */
@@ -1879,6 +1817,7 @@ body.light-theme .btn.primary,
 /* Large Tablets & Small Laptops */
 
 @media (max-width: 1100px) {
+
     .navbar {
         gap: 12px;
     }
@@ -1890,7 +1829,6 @@ body.light-theme .btn.primary,
 
     .hero {
         gap: 40px;
-
         padding-top: 65px;
         padding-bottom: 65px;
     }
@@ -1917,9 +1855,11 @@ body.light-theme .btn.primary,
     }
 }
 
+
 /* Tablets & Mobile Navigation */
 
 @media (max-width: 900px) {
+
     .navbar {
         flex-wrap: wrap;
     }
@@ -1987,7 +1927,6 @@ body.light-theme .btn.primary,
         opacity: 1;
         visibility: visible;
         pointer-events: auto;
-
         transform: translateY(0) scale(1);
     }
 
@@ -2037,9 +1976,11 @@ body.light-theme .btn.primary,
     }
 }
 
+
 /* Mobile Devices */
 
 @media (max-width: 768px) {
+
     :root {
         --glass-height: 44px;
     }
@@ -2122,7 +2063,6 @@ body.light-theme .btn.primary,
 
     .stats {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-
         gap: 12px;
         padding-bottom: 20px;
     }
@@ -2215,7 +2155,6 @@ body.light-theme .btn.primary,
 
     .payment-flow li:not(:last-child)::after {
         display: block;
-
         content: '\2193';
 
         top: auto;
@@ -2242,9 +2181,11 @@ body.light-theme .btn.primary,
     }
 }
 
+
 /* Contact Mobile Layout */
 
 @media (max-width: 600px) {
+
     #contact {
         padding-top: 30px;
         padding-bottom: 30px;
@@ -2254,7 +2195,6 @@ body.light-theme .btn.primary,
     .contact-grid {
         grid-template-columns: 1fr;
         max-width: 380px;
-
         gap: 10px;
     }
 
@@ -2273,9 +2213,11 @@ body.light-theme .btn.primary,
     }
 }
 
+
 /* Small Mobile Devices */
 
 @media (max-width: 480px) {
+
     .hero {
         padding-top: 35px;
     }
@@ -2330,9 +2272,18 @@ body.light-theme .btn.primary,
         font-size: 27px;
     }
 
+    /* Responsive Liquid Glass Section Labels */
+
     .eyebrow {
-        font-size: 10px;
-        letter-spacing: 2px;
+        font-size: 11px;
+        letter-spacing: 0.3px;
+        padding: 7px 13px;
+        gap: 6px;
+    }
+
+    .eyebrow svg {
+        width: 14px;
+        height: 14px;
     }
 
     .card {
@@ -2340,11 +2291,11 @@ body.light-theme .btn.primary,
     }
 }
 
-/* ==================================================
-   32. TOUCH DEVICE OPTIMISATION
-================================================== */
+
+/* 32. TOUCH DEVICE OPTIMISATION */
 
 @media (hover: none) {
+
     .card:hover,
     .stat-card:hover,
     .tech-card:hover,
@@ -2358,11 +2309,11 @@ body.light-theme .btn.primary,
     }
 }
 
-/* ==================================================
-   33. REDUCED MOTION ACCESSIBILITY
-================================================== */
+
+/* 33. REDUCED MOTION ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
@@ -2386,6 +2337,7 @@ body.light-theme .btn.primary,
         transform: none;
     }
 }
+
 
 /* ==================================================
    END OF PORTFOLIO 2.0 STYLESHEET
